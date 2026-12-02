@@ -1,928 +1,927 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth"><head>
+<!--
+  ANTON PRODS — página principal (ES).
+  Los atributos data-en / data-en-* contienen la traducción al inglés.
+  Tras editar este archivo, ejecuta:  python3 build-en.py   para regenerar /en/index.html
+-->
+<html lang="es" data-en-lang="en">
+<head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ANTON PRODS | Modelado 3D industrial y visualización</title>
-  <meta name="description" content="Estudio 3D especializado en modelado a medida, optimización CAD, materiales PBR y visualización de producto para industria, agencias y tiempo real." data-desc-en="3D studio specializing in custom 3D modeling, CAD optimization, PBR materials and product visualization for industry, agencies and real-time applications.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Fernando Antón | 3D Visualization for Industrial Machinery">Fernando Antón | Visualización 3D de maquinaria industrial</title>
+  <meta name="description" content="Visualización fotorrealista, del CAD al contenido visual y 3D interactivo para maquinaria industrial. Contenido visual 3D que ayuda a las empresas a presentar mejor sus productos y vender más." data-en-content="Photorealistic visualization, CAD-to-visual content and interactive 3D for industrial machinery. I create 3D visual content that helps companies present their products better and sell more.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="ANTONPRODS">
+  <meta name="author" content="Fernando Antón">
   <meta name="theme-color" content="#0f2440">
-  <link rel="canonical" href="https://antonprods.com/">
+  <link rel="canonical" href="https://antonprods.com/" data-en-href="https://antonprods.com/en/">
+  <link rel="alternate" hreflang="es" href="https://antonprods.com/">
+  <link rel="alternate" hreflang="en" href="https://antonprods.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://antonprods.com/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ANTON PRODS">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:url" content="https://antonprods.com/">
-  <meta property="og:title" content="ANTON PRODS | Modelado 3D industrial y visualización">
-  <meta property="og:description" content="Modelado 3D a medida, optimización CAD, materiales PBR y visualización de producto para industria, agencias y aplicaciones en tiempo real.">
-  <meta property="og:image" content="https://antonprods.com/Side_A.jpg">
-  <meta property="og:image:alt" content="Proyecto de visualización 3D industrial de ANTON PRODS">
-
+  <meta property="og:locale" content="es_ES" data-en-content="en_US">
+  <meta property="og:locale:alternate" content="en_US" data-en-content="es_ES">
+  <meta property="og:url" content="https://antonprods.com/" data-en-content="https://antonprods.com/en/">
+  <meta property="og:title" content="Fernando Antón | Visualización 3D de maquinaria industrial" data-en-content="Fernando Antón | 3D Visualization for Industrial Machinery">
+  <meta property="og:description" content="Contenido visual 3D para presentar mejor tus productos y aumentar tus oportunidades de venta." data-en-content="3D visual content to present your products better and win more sales.">
+  <meta property="og:image" content="https://antonprods.com/img/og-antonprods.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Visualización 3D de un generador industrial" data-en-content="3D visualization of an industrial generator">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ANTON PRODS | Modelado 3D industrial y visualización">
-  <meta name="twitter:description" content="Modelado 3D a medida, optimización CAD, materiales PBR y visualización de producto.">
-  <meta name="twitter:image" content="https://antonprods.com/Side_A.jpg">
-  <link rel="icon" type="image/png" href="LOGO_TRAS_BLANCO.png">
-  <link rel="apple-touch-icon" href="LOGO_TRAS_BLANCO.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-  <script type="application/ld+json">
+
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="image" href="img/modelado-3d-reloj-02-1200.webp" imagesrcset="img/modelado-3d-reloj-02-640.webp 640w, img/modelado-3d-reloj-02-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json" data-only="es">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://antonprods.com/#business",
-    "name": "ANTON PRODS",
-    "alternateName": "AntonProds",
-    "url": "https://antonprods.com/",
-    "logo": "https://antonprods.com/LOGO_TRAS_BLANCO.png",
-    "image": "https://antonprods.com/Side_A.jpg",
-    "description": "Estudio 3D especializado en modelado a medida, optimización CAD, materiales PBR y visualización de producto.",
-    "email": "hello@antonprods.com",
-    "founder": {
-      "@type": "Person",
-      "name": "Fernando Antón"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/fernando3dartist/",
-      "https://www.artstation.com/antonart"
-    ],
-    "areaServed": ["España", "Europa", "Internacional"],
-    "serviceType": [
-      "Modelado 3D industrial",
-      "Modelado 3D a medida",
-      "Optimización de modelos CAD",
-      "Visualización 3D de producto",
-      "Creación de assets 3D para tiempo real"
+    "@graph": [
+      { "@type": "WebSite", "@id": "https://antonprods.com/#website", "url": "https://antonprods.com/", "name": "ANTON PRODS", "inLanguage": "es", "publisher": { "@id": "https://antonprods.com/#business" } },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://antonprods.com/#business",
+        "name": "ANTON PRODS",
+        "url": "https://antonprods.com/",
+        "logo": "https://antonprods.com/img/icon-512.png",
+        "image": "https://antonprods.com/img/og-antonprods.jpg",
+        "description": "Contenido visual 3D para empresas de maquinaria industrial y producto: visualización fotorrealista y 3D interactivo para presentar mejor sus productos y vender más.",
+        "email": "hello@antonprods.com",
+        "founder": { "@id": "https://antonprods.com/#fernando" },
+        "knowsLanguage": ["es", "en"],
+        "sameAs": [ "https://www.linkedin.com/in/fernando3dartist/", "https://www.artstation.com/antonprods" ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de visualización 3D",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Visualización fotorrealista de maquinaria industrial" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Del CAD al contenido visual" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D interactivo y tiempo real" } }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://antonprods.com/#fernando",
+        "name": "Fernando Antón",
+        "jobTitle": "Experto en visualización 3D",
+        "image": "https://antonprods.com/img/fernando-anton-artista-3d.jpg",
+        "worksFor": { "@id": "https://antonprods.com/#business" },
+        "knowsAbout": ["Visualización 3D", "Maquinaria industrial", "Renders de producto", "CAD", "Unreal Engine"],
+        "sameAs": [ "https://www.linkedin.com/in/fernando3dartist/", "https://www.artstation.com/antonprods" ]
+      }
     ]
   }
   </script>
+  <template data-only="en">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebSite", "@id": "https://antonprods.com/en/#website", "url": "https://antonprods.com/en/", "name": "ANTON PRODS", "inLanguage": "en", "publisher": { "@id": "https://antonprods.com/#business" } },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://antonprods.com/#business",
+        "name": "ANTON PRODS",
+        "url": "https://antonprods.com/en/",
+        "logo": "https://antonprods.com/img/icon-512.png",
+        "image": "https://antonprods.com/img/og-antonprods.jpg",
+        "description": "3D visual content for industrial machinery and product companies: photorealistic visualization and interactive 3D to present products better and sell more.",
+        "email": "hello@antonprods.com",
+        "founder": { "@id": "https://antonprods.com/#fernando" },
+        "knowsLanguage": ["es", "en"],
+        "sameAs": [ "https://www.linkedin.com/in/fernando3dartist/", "https://www.artstation.com/antonprods" ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://antonprods.com/#fernando",
+        "name": "Fernando Antón",
+        "jobTitle": "3D visualization expert",
+        "image": "https://antonprods.com/img/fernando-anton-artista-3d.jpg",
+        "sameAs": [ "https://www.linkedin.com/in/fernando3dartist/", "https://www.artstation.com/antonprods" ]
+      }
+    ]
+  }
+  </script>
+  </template>
+
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: #fff; color: #1d1d1f; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-    img { display: block; max-width: 100%; }
+    @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
+    :root{
+      --ink:#1d1d1f; --muted:#5f5f66; --soft:#86868b; --line:rgba(0,0,0,.08);
+      --alt:#f5f5f7; --navy:#0f2440; --navy-2:#1a3558;
+      --radius:18px; --wrap:1080px; --ease:cubic-bezier(.25,.46,.45,.94); --header:68px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);-webkit-text-size-adjust:100%}
+    html:has(dialog[open]){overflow:hidden}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+    button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+    svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    :focus-visible{outline:2px solid var(--navy);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+    .skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;z-index:1000}
+    .skip:focus{left:8px}
 
-    /* Animations */
-    @keyframes fadeUp {
-      0% { opacity: 0; transform: translateY(40px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeIn {
-      0% { opacity: 0; }
-      100% { opacity: 1; }
-    }
-    .animate-fade-up { animation: fadeUp 1s ease-out forwards; }
-    .animate-fade-in { animation: fadeIn 1.2s ease-out forwards; }
+    section{padding:clamp(72px,11vw,128px) 0}
+    .alt{background:var(--alt)}
+    .head{text-align:center;margin-bottom:clamp(40px,6vw,64px)}
+    h2.title{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.1;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+    .lead{color:var(--muted);font-size:clamp(1rem,1.6vw,1.125rem);margin:14px auto 0;max-width:520px;text-wrap:pretty}
 
-    /* Scroll reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: opacity 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-                  transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .reveal.active { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
+    /* Botones */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 28px;border-radius:999px;font-size:.95rem;font-weight:500;text-decoration:none;transition:background .25s,transform .25s var(--ease),border-color .25s;white-space:nowrap}
+    .btn-primary{background:var(--navy);color:#fff}
+    .btn-primary:hover{background:var(--navy-2);transform:translateY(-1px)}
+    .btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
+    .btn-ghost:hover{background:rgba(255,255,255,.12)}
+    .btn-line{border:1px solid rgba(0,0,0,.14);color:var(--ink);background:#fff;min-height:44px;padding:0 20px}
+    .btn-line:hover{border-color:var(--ink)}
+    .btn-sm{min-height:36px;padding:0 16px;font-size:.82rem}
 
-    /* Nav blur */
-    .nav-blur {
-      backdrop-filter: saturate(180%) blur(20px);
-      -webkit-backdrop-filter: saturate(180%) blur(20px);
+    /* Cabecera */
+    .site-header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+    .site-header.scrolled{box-shadow:0 1px 12px rgba(0,0,0,.06)}
+    .nav{height:var(--header);display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;text-decoration:none}
+    .brand img{height:48px;width:auto}
+    footer .brand img{height:56px}
+    .menu{display:flex;align-items:center;gap:28px;list-style:none}
+    .menu a{font-size:.85rem;color:var(--muted);text-decoration:none;transition:color .2s}
+    .menu a:hover{color:var(--ink)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .lang{font-size:.78rem;font-weight:600;color:var(--muted);text-decoration:none;padding:6px 8px;border-radius:8px}
+    .lang:hover{background:rgba(0,0,0,.05);color:var(--ink)}
+    .burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;font-size:22px;margin-right:-10px}
+    .burger .x{display:none}
+    .burger[aria-expanded="true"] .x{display:block}.burger[aria-expanded="true"] .m{display:none}
+    @media (max-width:859px){
+      .burger{display:inline-flex}
+      .nav-actions .btn{display:none}
+      .menu{position:absolute;top:var(--header);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);padding:8px 20px 20px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s var(--ease)}
+      .menu.open{transform:none;opacity:1;visibility:visible}
+      .menu a{display:block;padding:14px 0;font-size:1rem;color:var(--ink);border-bottom:1px solid var(--line)}
+      .menu li.cta-li{padding-top:16px}
+      .menu li.cta-li a{border:0;color:#fff;text-align:center;padding:0}
     }
+    @media (min-width:860px){.menu li.cta-li{display:none}}
 
-    /* Project card hover */
-    .project-card {
-      transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-                  box-shadow 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .project-card:hover {
-      transform: scale(1.02);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.12);
-    }
-    .project-card:hover .project-img { transform: scale(1.05); }
-    .project-img {
-      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
+    /* Portada */
+    .hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:center;padding:calc(var(--header) + 40px) 0 64px;color:#fff;overflow:hidden;background:#0b0b0d}
+    .slides{position:absolute;inset:0}
+    .slide{position:absolute;inset:0;opacity:0;transition:opacity 2s ease-in-out}
+    .slide.on{opacity:1}
+    .slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.4) 50%,rgba(0,0,0,.72) 100%)}
+    .hero .wrap{position:relative;z-index:1;width:100%}
+    .hero-inner{max-width:760px;margin-inline:auto;text-align:center}
+    .hero h1{font-weight:700;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+    .hero h1 .name{display:block;font-size:clamp(2.4rem,6.4vw,4.6rem)}
+    .hero h1 .role{display:block;margin-top:10px;font-size:clamp(1.05rem,2.2vw,1.45rem);font-weight:500;letter-spacing:-.01em;color:rgba(255,255,255,.8)}
+    .hero p.sub{margin:26px auto 0;max-width:540px;font-size:clamp(1rem,1.7vw,1.15rem);color:rgba(255,255,255,.92);text-wrap:pretty}
+    .hero .ctas{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .hero .proof{margin-top:26px;font-size:.82rem;color:rgba(255,255,255,.72)}
+    @media (max-width:560px){.hero .ctas .btn{width:100%}}
 
-    /* Link arrow */
-    .link-arrow { transition: transform 0.3s ease, color 0.3s ease; }
-    .link-arrow:hover .arrow-icon { transform: translateX(4px); }
+    /* Proyectos — todas las tarjetas iguales */
+    .projects{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}
+    .proj{display:block;text-decoration:none;color:inherit;width:100%}
+    @media (min-width:640px){.proj{width:calc((100% - 24px) / 2)}}
+    @media (min-width:1000px){.proj{width:calc((100% - 48px) / 3)}}
+    .proj .media{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#e9e9ec}
+    .proj img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+    .proj:hover img{transform:scale(1.045)}
+    .proj .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px 0}
+    .proj h3{font-size:1.02rem;font-weight:600;letter-spacing:-.01em}
+    .proj span.cat{font-size:.8rem;color:var(--soft);white-space:nowrap}
 
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #f5f5f7; }
-    ::-webkit-scrollbar-thumb { background: #c7c7cc; border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: #8e8e93; }
+    /* Servicios */
+    .services{display:grid;gap:16px;grid-template-columns:1fr}
+    @media (min-width:860px){.services{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .svc{background:#fff;border-radius:var(--radius);padding:clamp(26px,3.5vw,36px);border:1px solid var(--line)}
+    .svc .ico{width:44px;height:44px;border-radius:12px;background:var(--alt);display:grid;place-items:center;color:var(--navy);font-size:21px;margin-bottom:20px}
+    .svc h3{font-size:1.15rem;letter-spacing:-.015em;margin-bottom:6px}
+    .svc p{color:var(--muted);font-size:.95rem;max-width:400px}
+    .also{text-align:center;color:var(--muted);font-size:.92rem;margin-top:32px}
 
-    /* Modal */
-    .modal-overlay {
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-                  visibility 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .modal-overlay.open { opacity: 1; visibility: visible; }
-    .modal-panel {
-      transform: translateY(60px) scale(0.97);
-      opacity: 0;
-      transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-                  opacity 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .modal-overlay.open .modal-panel { transform: translateY(0) scale(1); opacity: 1; }
-    .modal-gallery-img { transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
-    .modal-gallery-img:hover { transform: scale(1.03); }
-    body.modal-open { overflow: hidden; }
+    /* Proceso */
+    .steps{display:grid;gap:28px;grid-template-columns:1fr;counter-reset:s;list-style:none}
+    @media (min-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (min-width:960px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    .steps li{border-top:1px solid rgba(0,0,0,.14);padding-top:18px}
+    .steps li::before{counter-increment:s;content:counter(s);display:block;font-weight:600;font-size:.85rem;color:var(--navy);margin-bottom:10px}
+    .steps h3{font-size:1.02rem;margin-bottom:4px}
+    .steps p{color:var(--muted);font-size:.92rem}
 
-    /* Lightbox */
-    .lightbox {
-      transition: opacity 0.3s ease;
-    }
-    .lightbox.active { opacity: 1; pointer-events: auto; }
-    .lightbox.inactive { opacity: 0; pointer-events: none; }
+    /* Sobre mí */
+    .about{display:grid;gap:clamp(36px,6vw,80px);grid-template-columns:1fr;align-items:center}
+    @media (min-width:860px){.about{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+    .portrait{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:#4a4a4c;max-width:420px;width:100%;margin-inline:auto}
+    .portrait img{width:100%;height:100%;object-fit:cover}
+    .about .text p{color:var(--muted);font-size:1.02rem;margin-top:14px;max-width:540px}
+    .about .text h2+p{margin-top:20px}
+    .about .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+    @media (max-width:859px){.about .text{text-align:center}.about .text p{margin-inline:auto}.about .row{justify-content:center}}
 
-    /* Mobile menu */
-    #mobileMenu {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.3s ease;
-      opacity: 0;
-    }
-    #mobileMenu.open { max-height: 400px; opacity: 1; }
+    /* FAQ */
+    .faq{max-width:720px;margin-inline:auto}
+    .faq details{border-bottom:1px solid var(--line)}
+    .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;font-size:1rem}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary .i{transition:transform .25s;font-size:18px;color:var(--soft)}
+    .faq details[open] summary .i{transform:rotate(45deg)}
+    .faq details p{color:var(--muted);padding:0 0 22px;max-width:640px}
 
-    /* Mobile touch targets */
-    @media (max-width: 640px) {
-      .btn-touch { min-height: 44px; min-width: 44px; }
-    }
+    /* Contacto */
+    .contact-box{max-width:760px;margin-inline:auto}
+    .contact-box .head{margin-bottom:32px}
+    .perks{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 24px;border-top:1px solid var(--line);margin-top:24px;padding-top:20px;font-size:.86rem;color:var(--muted)}
+    .perks li{display:flex;align-items:center;gap:7px}
+    .perks .i{color:var(--navy);font-size:16px}
+    .mail-alt{text-align:center;margin-top:24px;color:var(--muted);font-size:.95rem}
+    .mail-alt a{display:inline-flex;align-items:center;gap:8px;color:var(--navy);font-weight:600;text-decoration:none;min-height:44px;padding:0 4px}
+    .mail-alt a:hover{text-decoration:underline}
+    form.card-form{background:#fff;border-radius:var(--radius);padding:clamp(22px,4vw,36px);box-shadow:0 1px 3px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.05)}
+    .fgrid{display:grid;gap:16px;grid-template-columns:1fr}
+    @media (min-width:600px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.full{grid-column:1/-1}}
+    label{display:block;font-size:.8rem;font-weight:500;margin-bottom:6px}
+    label .opt{color:var(--soft);font-weight:400}
+    input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:12px;padding:12px 14px;min-height:48px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+    select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236e6e73' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+    textarea{min-height:130px;resize:vertical}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,36,64,.14)}
+    input::placeholder,textarea::placeholder{color:#a1a1a6}
+    .check{display:flex;gap:10px;align-items:flex-start;font-size:.84rem;color:var(--muted);font-weight:400}
+    .check input{width:20px;height:20px;min-height:0;padding:0;flex:none;margin-top:2px;-webkit-appearance:auto;appearance:auto;accent-color:var(--navy)}
+    .check a{color:var(--navy)}
+    .hp{position:absolute;left:-5000px}
+    .form-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:22px}
+    .form-foot small{color:var(--soft);font-size:.8rem}
+    @media (max-width:599px){.form-foot .btn{width:100%}.form-foot small{width:100%;text-align:center}}
+    .status{font-size:.9rem;margin-top:14px;min-height:1em}
+    .status.err{color:#c0352b}
+    .ok-box{text-align:center;padding:40px 10px}
+    .ok-box .i{font-size:40px;color:#2f8f46;margin:0 auto 12px}
+    .ok-box h3{font-size:1.3rem}
+    .ok-box p{color:var(--muted);margin-top:6px}
 
-    /* Hero gradient */
-    .hero-gradient {
-      background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(15,36,64,0.07) 0%, transparent 70%);
-    }
-    .hero-title {
-      font-size: 2.4rem !important;
-      line-height: 1.05 !important;
-      letter-spacing: 0 !important;
-    }
-    .hero-copy {
-      max-width: 560px;
-      margin-left: auto;
-      margin-right: auto;
-      line-height: 1.45 !important;
-    }
-    @media (max-width: 640px) {
-      .hero-title {
-        font-size: 2.05rem !important;
-        line-height: 1.08 !important;
-      }
-      .hero-copy {
-        max-width: 300px;
-        font-size: 0.98rem !important;
-      }
-    }
-    @media (min-width: 768px) {
-      .hero-title { font-size: 3.5rem !important; }
-    }
-    @media (min-width: 1024px) {
-      .hero-title { font-size: 4.15rem !important; }
-    }
+    /* Pie */
+    footer{background:#111113;color:rgba(255,255,255,.6);padding:40px 0;font-size:.85rem}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+    footer a{text-decoration:none}
+    footer a:hover{color:#fff}
+    footer .brand{color:#fff}
+    .social{display:flex;gap:8px}
+    .social a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;font-size:16px}
+    .social a:hover{border-color:#fff}
+    .legal{display:flex;flex-wrap:wrap;gap:6px 20px}
+    @media (max-width:640px){footer .wrap{flex-direction:column;text-align:center}.legal{justify-content:center}}
 
-    /* Header logo and project descriptions */
-    #navbar .header-logo { filter: brightness(0); }
-    .project-details { margin-bottom: 2rem; }
-    .project-tags {
-      color: #0071e3;
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      line-height: 1.8;
-      margin-bottom: 1.25rem;
-    }
-    .project-copy { color: #6e6e73; font-size: 0.875rem; font-weight: 300; line-height: 1.75; }
-    .project-copy p + p { margin-top: 1rem; }
-    .project-credits {
-      border-top: 1px solid rgba(0, 0, 0, 0.08);
-      margin-top: 1.5rem;
-      padding-top: 1rem;
-      color: #6e6e73;
-      font-size: 0.8125rem;
-      line-height: 1.8;
-      overflow-wrap: anywhere;
-    }
-    .project-credits div + div { margin-top: 0.3rem; }
-    .project-credits dt { display: inline; color: #1d1d1f; font-weight: 600; }
-    .project-credits dd { display: inline; margin: 0; }
-    .project-credits a { color: #0071e3; text-decoration: underline; text-underline-offset: 3px; }
-    .project-credits a:hover { color: #0077ed; }
-    .project-credits a:focus-visible { outline: 2px solid #0071e3; outline-offset: 3px; }
-    .project-note {
-      margin-top: 1.25rem;
-      padding: 0.9rem 1rem;
-      border-left: 2px solid #d2d2d7;
-      background: #f5f5f7;
-      color: #6e6e73;
-      font-size: 0.75rem;
-      font-style: italic;
-      line-height: 1.7;
-    }
-    @media (min-width: 640px) {
-      .project-copy { font-size: 1rem; }
-      .project-credits { font-size: 0.875rem; }
-      .project-note { font-size: 0.8125rem; }
+    /* CTA fijo en móvil */
+    .sticky-cta{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;display:none;box-shadow:0 10px 30px rgba(15,36,64,.35);transform:translateY(140%);transition:transform .35s var(--ease)}
+    .sticky-cta.show{transform:none}
+    @media (max-width:859px){.sticky-cta{display:flex}}
+
+    /* Fichas de proyecto */
+    dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:var(--ink)}
+    dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+    .dlg-scroll{height:100%;overflow-y:auto;overscroll-behavior:contain;padding:12px 10px;display:flex;justify-content:center;align-items:flex-start}
+    @media (min-width:640px){.dlg-scroll{padding:48px 20px}}
+    .dlg-panel{position:relative;background:#fff;border-radius:var(--radius);width:100%;max-width:880px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:pop .45s var(--ease)}
+    @keyframes pop{from{opacity:0;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}
+    .dlg-close{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;display:grid;place-items:center;font-size:18px;backdrop-filter:blur(8px)}
+    .dlg-close:hover{background:rgba(0,0,0,.72)}
+    .dlg-cover{aspect-ratio:16/9;background:#111}
+    .dlg-cover img{width:100%;height:100%;object-fit:cover}
+    .dlg-body{padding:clamp(22px,5vw,44px)}
+    .dlg-body .cat{font-size:.82rem;color:var(--soft)}
+    .dlg-body h2{font-size:clamp(1.6rem,3.6vw,2.2rem);letter-spacing:-.025em;line-height:1.15;margin:4px 0 14px}
+    .dlg-body .copy{color:var(--muted);max-width:640px}
+    .facts{display:grid;gap:14px;grid-template-columns:1fr;margin:24px 0 0;padding:20px;background:var(--alt);border-radius:14px}
+    @media (min-width:640px){.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .facts dt{font-size:.75rem;color:var(--soft);font-weight:500}
+    .facts dd{font-size:.92rem;margin-top:2px}
+    .credits{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+    .credits div+div{margin-top:4px}
+    .credits dt{display:inline;color:var(--ink);font-weight:600}
+    .credits dd{display:inline}
+    .credits a{color:var(--navy)}
+    .note{margin-top:12px;color:var(--soft);font-size:.78rem}
+    .gallery{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+    @media (min-width:640px){.gallery.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .gallery button{border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#eee;display:block;width:100%}
+    .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+    .gallery button:hover img{transform:scale(1.04)}
+    .dlg-cta{margin-top:28px;padding:22px 24px;border-radius:14px;background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+    .dlg-cta p{font-weight:600}
+    .dlg-cta .btn{background:#fff;color:var(--navy)}
+    @media (max-width:520px){.dlg-cta .btn{width:100%}}
+    .video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin-top:24px}
+    .video button{position:absolute;inset:0;width:100%;display:grid;place-items:center}
+    .video button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
+    .video .play{position:relative;width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:var(--navy);font-size:26px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+    .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    /* Visor de imágenes */
+    #lightbox .lb{height:100%;display:grid;place-items:center;padding:56px 12px}
+    #lightbox img{max-width:min(94vw,1400px);max-height:84vh;width:auto;height:auto;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+    .lb-btn{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;font-size:22px}
+    .lb-btn:hover{background:rgba(255,255,255,.26)}
+    .lb-prev{left:12px}.lb-next{right:12px}
+    #lightbox .dlg-close{position:fixed;top:14px;right:14px;background:rgba(255,255,255,.14)}
+    .lb-count{position:fixed;bottom:16px;left:0;right:0;text-align:center;color:rgba(255,255,255,.75);font-size:.85rem}
+
+    .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+    .js .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .js .reveal{opacity:1;transform:none}
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, -apple-system, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.right-3{right:0.75rem}.top-3{top:0.75rem}.right-4{right:1rem}.top-4{top:1rem}.z-50{z-index:50}.z-0{z-index:0}.z-10{z-index:10}.z-\[100\]{z-index:100}.z-\[200\]{z-index:200}.mx-auto{margin-left:auto;margin-right:auto}.mx-2{margin-left:0.5rem;margin-right:0.5rem}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-10{margin-bottom:2.5rem}.mb-3{margin-bottom:0.75rem}.mt-3{margin-top:0.75rem}.mt-8{margin-top:2rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.mt-4{margin-top:1rem}.mt-12{margin-top:3rem}.mt-auto{margin-top:auto}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.aspect-\[4\/5\]{aspect-ratio:4/5}.aspect-\[16\/9\]{aspect-ratio:16/9}.aspect-video{aspect-ratio:16 / 9}.h-11{height:2.75rem}.h-6{height:1.5rem}.h-full{height:100%}.h-9{height:2.25rem}.h-10{height:2.5rem}.max-h-\[88vh\]{max-height:88vh}.min-h-\[44px\]{min-height:44px}.min-h-screen{min-height:100vh}.min-h-\[120px\]{min-height:120px}.w-auto{width:auto}.w-full{width:100%}.w-9{width:2.25rem}.w-10{width:2.5rem}.max-w-\[980px\]{max-width:980px}.max-w-\[680px\]{max-width:680px}.max-w-\[95\%\]{max-width:95%}.max-w-\[92vw\]{max-width:92vw}.shrink-0{flex-shrink:0}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-6{gap:1.5rem}.gap-1\.5{gap:0.375rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.gap-5{gap:1.25rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-black\/5{border-color:rgb(0 0 0 / 0.05)}.border-white\/30{border-color:rgb(255 255 255 / 0.3)}.border-black\/10{border-color:rgb(0 0 0 / 0.1)}.border-green-200{--tw-border-opacity:1;border-color:rgb(187 247 208 / var(--tw-border-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-apple-blue{--tw-bg-opacity:1;background-color:rgb(15 36 64 / var(--tw-bg-opacity, 1))}.bg-apple-light{--tw-bg-opacity:1;background-color:rgb(245 245 247 / var(--tw-bg-opacity, 1))}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-apple-dark{--tw-bg-opacity:1;background-color:rgb(29 29 31 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/90{background-color:rgb(0 0 0 / 0.9)}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1\.5{padding:0.375rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.px-8{padding-left:2rem;padding-right:2rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.pb-16{padding-bottom:4rem}.pt-12{padding-top:3rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-xs{font-size:0.75rem;line-height:1rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-2xl{font-size:1.5rem;line-height:2rem}.font-normal{font-weight:400}.font-semibold{font-weight:600}.font-bold{font-weight:700}.font-light{font-weight:300}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-\[1\.15\]{line-height:1.15}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.tracking-tighter{letter-spacing:-0.05em}.tracking-wider{letter-spacing:0.05em}.text-apple-dark{--tw-text-opacity:1;color:rgb(29 29 31 / var(--tw-text-opacity, 1))}.text-apple-gray{--tw-text-opacity:1;color:rgb(134 134 139 / var(--tw-text-opacity, 1))}.text-apple-blue{--tw-text-opacity:1;color:rgb(15 36 64 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-apple-light{--tw-text-opacity:1;color:rgb(245 245 247 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-green-800{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.text-white\/40{color:rgb(255 255 255 / 0.4)}.shadow-\[0_1px_3px_rgba\(0\2c 0\2c 0\2c 0\.04\)\2c 0_4px_12px_rgba\(0\2c 0\2c 0\2c 0\.03\)\]{--tw-shadow:0 1px 3px rgba(0,0,0,0.04),0 4px 12px rgba(0,0,0,0.03);--tw-shadow-colored:0 1px 3px var(--tw-shadow-color), 0 4px 12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-\[2500ms\]{transition-duration:2500ms}.duration-500{transition-duration:500ms}.duration-200{transition-duration:200ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.placeholder\:text-apple-gray\/40::placeholder{color:rgb(134 134 139 / 0.4)}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-apple-blueHover:hover{--tw-bg-opacity:1;background-color:rgb(26 53 88 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-black\/60:hover{background-color:rgb(0 0 0 / 0.6)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:text-apple-dark:hover{--tw-text-opacity:1;color:rgb(29 29 31 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-\[0_2px_8px_rgba\(0\2c 0\2c 0\2c 0\.06\)\2c 0_8px_24px_rgba\(0\2c 0\2c 0\2c 0\.06\)\]:hover{--tw-shadow:0 2px 8px rgba(0,0,0,0.06),0 8px 24px rgba(0,0,0,0.06);--tw-shadow-colored:0 2px 8px var(--tw-shadow-color), 0 8px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-apple-blue:focus{--tw-border-opacity:1;border-color:rgb(15 36 64 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-apple-blue\/30:focus{--tw-ring-color:rgb(15 36 64 / 0.3)}.group:hover .group-hover\:text-apple-blue{--tw-text-opacity:1;color:rgb(15 36 64 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:right-4{right:1rem}.sm\:top-4{top:1rem}.sm\:right-6{right:1.5rem}.sm\:top-6{top:1.5rem}.sm\:mx-4{margin-left:1rem;margin-right:1rem}.sm\:my-8{margin-top:2rem;margin-bottom:2rem}.sm\:mb-12{margin-bottom:3rem}.sm\:mt-10{margin-top:2.5rem}.sm\:mt-4{margin-top:1rem}.sm\:mb-10{margin-bottom:2.5rem}.sm\:mb-2{margin-bottom:0.5rem}.sm\:mb-4{margin-bottom:1rem}.sm\:mb-6{margin-bottom:1.5rem}.sm\:mb-8{margin-bottom:2rem}.sm\:mt-5{margin-top:1.25rem}.sm\:mt-16{margin-top:4rem}.sm\:h-12{height:3rem}.sm\:h-7{height:1.75rem}.sm\:h-10{height:2.5rem}.sm\:w-auto{width:auto}.sm\:w-10{width:2.5rem}.sm\:w-12{width:3rem}.sm\:max-w-\[90\%\]{max-width:90%}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-4{gap:1rem}.sm\:gap-6{gap:1.5rem}.sm\:gap-12{gap:3rem}.sm\:gap-5{gap:1.25rem}.sm\:gap-8{gap:2rem}.sm\:gap-3{gap:0.75rem}.sm\:space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.sm\:p-6{padding:1.5rem}.sm\:p-12{padding:3rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-20{padding-top:5rem;padding-bottom:5rem}.sm\:py-3{padding-top:0.75rem;padding-bottom:0.75rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:pb-20{padding-bottom:5rem}.sm\:pt-3{padding-top:0.75rem}.sm\:text-left{text-align:left}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width: 768px){.md\:my-16{margin-top:4rem;margin-bottom:4rem}.md\:mb-16{margin-bottom:4rem}.md\:mb-12{margin-bottom:3rem}.md\:flex{display:flex}.md\:hidden{display:none}.md\:max-w-\[860px\]{max-width:860px}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:gap-16{gap:4rem}.md\:p-10{padding:2.5rem}.md\:py-24{padding-top:6rem;padding-bottom:6rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:gap-8{gap:2rem}.lg\:gap-20{gap:5rem}.lg\:p-12{padding:3rem}.lg\:py-32{padding-top:8rem;padding-bottom:8rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}}</style></head>
-<body class="">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
 
-<div class="overflow-x-hidden">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l3 3 5-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+  <symbol id="i-cad" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z"/><path d="M13 12l6 6"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="i-artstation" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M0 17.723l2.027 3.505h.001a2.424 2.424 0 0 0 2.164 1.333h13.457l-2.792-4.838H0zm24 .025c0-.484-.143-.935-.388-1.314L15.728 2.728a2.424 2.424 0 0 0-2.142-1.289H9.419L21.598 22.54l1.92-3.325c.378-.637.482-.919.482-1.467zm-11.129-3.462L7.428 4.858l-5.444 9.428h10.887z"/></symbol>
+</svg>
 
-  <!-- ==================== NAVBAR ==================== -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 nav-blur bg-white/80 border-b border-black/5 transition-all duration-300">
-    <div class="max-w-[980px] mx-auto px-4 sm:px-6 flex items-center justify-between h-11 sm:h-12">
-      <a href="#hero" class="flex items-center gap-2 group">
-        <img src="LOGO_TRAS_BLANCO.png" alt="Logotipo de ANTON PRODS" class="header-logo h-6 sm:h-7 w-auto object-contain">
-        <span class="text-xs sm:text-sm font-semibold tracking-tight text-apple-dark group-hover:text-apple-blue transition-colors duration-300">ANTON PRODS</span>
-      </a>
-      <div class="hidden md:flex items-center gap-6 lg:gap-8">
-        <a href="#proyectos" class="text-xs font-normal text-apple-gray hover:text-apple-dark transition-colors duration-300" data-i18n="Proyectos" data-i18n-en="Projects">Proyectos</a>
-        <a href="#sobre-mi" class="text-xs font-normal text-apple-gray hover:text-apple-dark transition-colors duration-300" data-i18n="Sobre mí" data-i18n-en="About me">Sobre mí</a>
-        <a href="#servicios" class="text-xs font-normal text-apple-gray hover:text-apple-dark transition-colors duration-300" data-i18n="Servicios" data-i18n-en="Services">Servicios</a>
-        <a href="#contacto" class="text-xs font-normal text-apple-gray hover:text-apple-dark transition-colors duration-300" data-i18n="Contacto" data-i18n-en="Contact">Contacto</a>
-        <button id="langToggle" onclick="toggleLang()" class="text-xs font-medium text-apple-gray hover:text-apple-dark transition-colors duration-300 px-2 py-1 rounded-lg hover:bg-black/5 ml-2" title="Switch language">
-          <span id="langLabel">EN</span>
-        </button>
-      </div>
-      <button id="menuToggle" class="md:hidden p-1.5 text-apple-dark btn-touch" aria-label="Menú">
-        <iconify-icon icon="lucide:menu" width="22" height="22"></iconify-icon>
+<a class="skip" href="#main" data-en="Skip to content">Saltar al contenido</a>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="ANTON PRODS – inicio" data-en-aria-label="ANTON PRODS – home">
+      <img src="img/logo-antonprods-negro.png" alt="ANTON PRODS" width="240" height="170">
+    </a>
+    <nav aria-label="Principal" data-en-aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+        <li><a href="#servicios" data-en="Services">Servicios</a></li>
+        <li><a href="#sobre-mi" data-en="About">Sobre mí</a></li>
+        <li><a href="#contacto" data-en="Contact">Contacto</a></li>
+        <li class="cta-li"><a class="btn btn-primary" href="#contacto" data-en="Get a quote">Solicitar presupuesto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="lang" href="en/" hreflang="en" lang="en" data-en-href="../" data-en-hreflang="es" data-en-lang="es" data-en="ES" aria-label="English version" data-en-aria-label="Versión en español">EN</a>
+      <a class="btn btn-primary btn-sm" href="#contacto" data-en="Get a quote">Solicitar presupuesto</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-en-aria-label="Open menu">
+        <svg class="i m"><use href="#i-menu"/></svg><svg class="i x"><use href="#i-x"/></svg>
       </button>
     </div>
-    <div id="mobileMenu" class="md:hidden bg-white/95 nav-blur border-t border-black/5">
-      <div class="max-w-[980px] mx-auto px-4 sm:px-6 py-3 sm:py-4 flex flex-col gap-3 sm:gap-4">
-        <a href="#proyectos" class="mobile-nav-link text-sm text-apple-gray hover:text-apple-dark transition-colors py-1" data-i18n="Proyectos" data-i18n-en="Projects">Proyectos</a>
-        <a href="#sobre-mi" class="mobile-nav-link text-sm text-apple-gray hover:text-apple-dark transition-colors py-1" data-i18n="Sobre mí" data-i18n-en="About me">Sobre mí</a>
-        <a href="#servicios" class="mobile-nav-link text-sm text-apple-gray hover:text-apple-dark transition-colors py-1" data-i18n="Servicios" data-i18n-en="Services">Servicios</a>
-        <a href="#contacto" class="mobile-nav-link text-sm text-apple-gray hover:text-apple-dark transition-colors py-1" data-i18n="Contacto" data-i18n-en="Contact">Contacto</a>
-        <button onclick="toggleLang(); document.getElementById('mobileMenu').classList.remove('open'); document.querySelector('#menuToggle iconify-icon').setAttribute('icon','lucide:menu')" class="text-sm text-apple-gray hover:text-apple-dark transition-colors py-1 flex items-center gap-2 mt-2 pt-2 border-t border-black/5">
-          🌐 <span id="langLabelMobile">EN</span>
-        </button>
-      </div>
-    </div>
-  </nav>
+  </div>
+</header>
 
-  <!-- ==================== HERO ==================== -->
-  <section id="hero" class="relative min-h-screen flex items-center pt-12 pb-16 sm:pb-20 px-4 sm:px-6 overflow-hidden">
-    <!-- Background Carousel -->
-    <div class="absolute inset-0 z-0">
-      <div id="heroSlide0" class="absolute inset-0 transition-opacity duration-[2500ms] ease-in-out" style="opacity: 1;">
-        <img src="Side_A.jpg" alt="" fetchpriority="high" decoding="async" class="w-full h-full object-cover scale-105">
-      </div>
-      <div id="heroSlide1" class="absolute inset-0 transition-opacity duration-[2500ms] ease-in-out" style="opacity: 0;">
-        <img src="fernando-anton-r-jordan-roja-01.jpg" alt="" class="w-full h-full object-cover scale-105">
-      </div>
-      <div id="heroSlide2" class="absolute inset-0 transition-opacity duration-[2500ms] ease-in-out" style="opacity: 0;">
-        <img src="fernando-anton-r-tous-manifesto-03.jpg" alt="" class="w-full h-full object-cover scale-105">
-      </div>
-      <div id="heroSlide3" class="absolute inset-0 transition-opacity duration-[2500ms] ease-in-out" style="opacity: 0;">
-        <img src="fernando-anton-r-reloj-02.jpg" alt="" class="w-full h-full object-cover scale-105">
-      </div>
-      <div class="absolute inset-0 bg-black/40"></div>
-    </div>
+<main id="main">
 
-    <!-- Content -->
-    <div class="relative z-10 max-w-[680px] w-full mx-auto text-center">
-      
-      <h1 class="hero-title text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white animate-fade-up" style="animation-delay:0.4s;opacity:0;">
-        <span data-i18n="Modelado 3D para industria, producto y real-time." data-i18n-en="3D modeling for industry, product and real-time.">Modelado 3D para industria, producto y real-time.</span>
-      </h1>
-      <p class="hero-copy mt-4 sm:mt-5 text-white text-base sm:text-lg font-light animate-fade-up" style="animation-delay:0.7s;opacity:0;" data-i18n="Assets a medida, CAD optimizado y renders listos para producción." data-i18n-en="Custom assets, optimized CAD and production-ready renders.">Assets a medida, CAD optimizado y renders listos para producción.</p>
-     
-      <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 animate-fade-up" style="animation-delay:1s;opacity:0;">
-        <a href="#proyectos" class="bg-apple-blue hover:bg-apple-blueHover text-white text-sm font-medium px-7 sm:px-8 py-2.5 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 min-h-[44px] flex items-center w-full sm:w-auto justify-center" data-i18n="Ver proyectos" data-i18n-en="View projects">Ver proyectos</a>
-        <a href="#contacto" class="text-white text-sm font-medium px-7 sm:px-8 py-2.5 sm:py-3 rounded-full border border-white/30 hover:bg-white/10 transition-all duration-300 min-h-[44px] flex items-center w-full sm:w-auto justify-center" data-i18n="Hablemos" data-i18n-en="Let's talk">Hablemos</a>
+  <!-- PORTADA -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="slides" aria-hidden="true">
+      <div class="slide on"><img src="img/modelado-3d-reloj-02-1200.webp" srcset="img/modelado-3d-reloj-02-640.webp 640w, img/modelado-3d-reloj-02-1200.webp 1200w" sizes="100vw" alt="" fetchpriority="high" width="1200" height="675"></div>
+      <div class="slide"><img data-src="img/visualizacion-industrial-generador-01-1920.webp" data-srcset="img/visualizacion-industrial-generador-01-640.webp 640w, img/visualizacion-industrial-generador-01-1200.webp 1200w, img/visualizacion-industrial-generador-01-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1080"></div>
+      <div class="slide"><img data-src="img/modelado-3d-zapatilla-jordan-01-1200.webp" data-srcset="img/modelado-3d-zapatilla-jordan-01-640.webp 640w, img/modelado-3d-zapatilla-jordan-01-1200.webp 1200w" sizes="100vw" alt="" width="1200" height="675"></div>
+      <div class="slide"><img data-src="img/tous-manifesto-entorno-3d-01-1200.webp" data-srcset="img/tous-manifesto-entorno-3d-01-640.webp 640w, img/tous-manifesto-entorno-3d-01-1200.webp 1200w" sizes="100vw" alt="" width="1200" height="675"></div>
+    </div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <h1 id="hero-title">
+          <span class="name">Fernando Antón</span>
+          <span class="role" data-en="3D visualization expert">Experto en visualización 3D</span>
+        </h1>
+        <p class="sub" data-en="I create 3D visual content that helps companies present their products better and increase their sales opportunities.">Creo contenido visual 3D para ayudar a las empresas a presentar mejor sus productos y aumentar sus oportunidades de venta.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#contacto" data-cta="hero" data-en="Get a quote">Solicitar presupuesto</a>
+          <a class="btn btn-ghost" href="#proyectos" data-en="View projects">Ver proyectos</a>
+        </div>
+        <p class="proof" data-en="Reply within 24 h · No-obligation quote">Respuesta en 24 h · Presupuesto sin compromiso</p>
       </div>
     </div>
   </section>
 
-  <!-- ==================== PROYECTOS ==================== -->
-  <section id="proyectos" class="py-16 sm:py-20 md:py-24 lg:py-32 px-4 sm:px-6 bg-apple-light">
-    <div class="max-w-[980px] mx-auto">
-      <div class="text-center mb-10 sm:mb-12 md:mb-16">
-        <p class="text-apple-blue text-xs font-semibold tracking-widest uppercase mb-3 reveal active" data-i18n="Portafolio" data-i18n-en="Portfolio">Portafolio</p>
-        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight reveal reveal-delay-1 active" data-i18n="Proyectos 3D seleccionados" data-i18n-en="Selected 3D projects">Proyectos 3D seleccionados</h2>
-        <p class="mt-3 sm:mt-4 text-apple-gray text-base sm:text-lg font-light reveal reveal-delay-2 active"><br></p>
+  <!-- PROYECTOS -->
+  <section id="proyectos" aria-labelledby="proyectos-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title" id="proyectos-title" data-en="Selected work">Proyectos</h2>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-
-        <!-- Project 1 - E-commerce Premium -->
-        <div class="project-card bg-white rounded-2xl overflow-hidden cursor-pointer reveal active" onclick="openModal('modal1')">
-          <div class="overflow-hidden aspect-[4/3]">
-            <img src="Side_A.jpg" alt="Visualización 3D de maquinaria industrial" loading="lazy" decoding="async" class="project-img w-full h-full object-cover">
-          </div>
-          <div class="p-5 sm:p-6 flex items-center justify-between">
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight" data-i18n="Visualización industrial" data-i18n-en="Industrial visualization">Visualización industrial</h3>
-            <div class="flex items-center gap-1.5 text-apple-blue text-sm font-medium link-arrow shrink-0">
-              <span data-i18n="Ver detalle" data-i18n-en="View details">Ver detalle</span>
-              <iconify-icon icon="lucide:arrow-right" width="14" height="14" class="arrow-icon transition-transform duration-300"></iconify-icon>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 - Fernando Anton R -->
-        <div class="project-card bg-white rounded-2xl overflow-hidden cursor-pointer reveal reveal-delay-1 active" onclick="openModal('modal2')">
-          <div class="overflow-hidden aspect-[4/3]">
-            <img src="fernando-anton-r-jordan-roja-01.jpg" alt="Modelado y render 3D de zapatilla Nike Jordan roja" loading="lazy" decoding="async" class="project-img w-full h-full object-cover">
-          </div>
-          <div class="p-5 sm:p-6 flex items-center justify-between">
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight" data-i18n="Nike Jordan" data-i18n-en="Nike Jordan">Nike Jordan</h3>
-            <div class="flex items-center gap-1.5 text-apple-blue text-sm font-medium link-arrow shrink-0">
-              <span data-i18n="Ver detalle" data-i18n-en="View details">Ver detalle</span>
-              <iconify-icon icon="lucide:arrow-right" width="14" height="14" class="arrow-icon transition-transform duration-300"></iconify-icon>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 - TOUS MANIFESTO -->
-        <div class="project-card bg-white rounded-2xl overflow-hidden cursor-pointer reveal reveal-delay-2 active" onclick="openModal('modal3')">
-          <div class="overflow-hidden aspect-[4/3]">
-            <img src="fernando-anton-r-tous-manifesto-03.jpg" alt="Proyecto 3D TOUS Manifesto para experiencia de marca" loading="lazy" decoding="async" class="project-img w-full h-full object-cover">
-          </div>
-          <div class="p-5 sm:p-6 flex items-center justify-between">
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight" data-i18n="Tous Manifesto" data-i18n-en="Tous Manifesto">Tous Manifesto</h3>
-            <div class="flex items-center gap-1.5 text-apple-blue text-sm font-medium link-arrow shrink-0">
-              <span data-i18n="Ver detalle" data-i18n-en="View details">Ver detalle</span>
-              <iconify-icon icon="lucide:arrow-right" width="14" height="14" class="arrow-icon transition-transform duration-300"></iconify-icon>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4 - Panel de Analytics -->
-        <div class="project-card bg-white rounded-2xl overflow-hidden cursor-pointer reveal reveal-delay-1 active" onclick="openModal('modal4')">
-          <div class="overflow-hidden aspect-[4/3]">
-            <img src="fernando-anton-r-reloj-02.jpg" alt="Visualización 3D de reloj Extendra" loading="lazy" decoding="async" class="project-img w-full h-full object-cover">
-          </div>
-          <div class="p-5 sm:p-6 flex items-center justify-between">
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight" data-i18n="Reloj Extendra" data-i18n-en="Extendra Watch">Reloj Extendra</h3>
-            <div class="flex items-center gap-1.5 text-apple-blue text-sm font-medium link-arrow shrink-0">
-              <span data-i18n="Ver detalle" data-i18n-en="View details">Ver detalle</span>
-              <iconify-icon icon="lucide:arrow-right" width="14" height="14" class="arrow-icon transition-transform duration-300"></iconify-icon>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5 - Proyecto Visual -->
-        <div class="project-card bg-white rounded-2xl overflow-hidden cursor-pointer reveal reveal-delay-2 active" onclick="openModal('modal5')">
-          <div class="overflow-hidden aspect-[4/3]">
-            <img src="5.jpg" alt="Visualización 3D fotorrealista de interior" loading="lazy" decoding="async" class="project-img w-full h-full object-cover">
-          </div>
-          <div class="p-5 sm:p-6 flex items-center justify-between">
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight" data-i18n="Visualización de interiores" data-i18n-en="Interior visualization">Visualización de interiores</h3>
-            <div class="flex items-center gap-1.5 text-apple-blue text-sm font-medium link-arrow shrink-0">
-              <span data-i18n="Ver detalle" data-i18n-en="View details">Ver detalle</span>
-              <iconify-icon icon="lucide:arrow-right" width="14" height="14" class="arrow-icon transition-transform duration-300"></iconify-icon>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SOBRE MÍ ==================== -->
-  <section id="sobre-mi" class="py-16 sm:py-20 md:py-24 lg:py-32 px-4 sm:px-6 bg-white">
-    <div class="max-w-[980px] mx-auto">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 md:gap-16 lg:gap-20 items-center">
-        <div class="reveal active">
-          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-black flex items-center justify-center p-8 sm:p-12">
-            <img src="LOGO_TRAS_BLANCO.jpg" alt="ANTON PRODS, estudio de modelado y visualización 3D" loading="lazy" decoding="async" class="w-full h-full object-contain">
-          </div>
-        </div>
-        <div>
-          <p class="text-apple-blue text-xs font-semibold tracking-widest uppercase mb-3 reveal active"><span style="font-size: 20px;"><span style="font-size: 32px;" data-i18n="Sobre mí" data-i18n-en="About me">Sobre mí</span></span></p>
-          <p class="text-apple-gray font-light leading-relaxed text-base sm:text-lg mb-4 sm:mb-6 reveal reveal-delay-2 active" style="text-align: justify; "><span data-i18n="Desarrollo modelos 3D a medida a partir de referencias, planos o conceptos, y también transformo modelos CAD y geometrías técnicas complejas en assets optimizados, organizados y visualmente impecables. Trabajo con maquinaria industrial, piezas técnicas, productos premium y entornos, preparando cada proyecto para renders, animaciones, presentaciones corporativas o aplicaciones interactivas en tiempo real. Combino una ejecución técnica sólida con materiales PBR y una presentación visual realista, siempre adaptada a las necesidades del cliente." data-i18n-en="I develop custom 3D models from references, drawings or concepts, and also transform CAD models and complex technical geometries into optimized, organized and visually polished assets. I work with industrial machinery, technical parts, premium products and environments, preparing each project for renders, animation, corporate presentations or real-time interactive applications. I combine solid technical execution with PBR materials and realistic visual presentation, always tailored to the client's needs.">Desarrollo modelos 3D a medida a partir de referencias, planos o conceptos, y también transformo modelos CAD y geometrías técnicas complejas en assets optimizados, organizados y visualmente impecables. Trabajo con maquinaria industrial, piezas técnicas, productos premium y entornos, preparando cada proyecto para renders, animaciones, presentaciones corporativas o aplicaciones interactivas en tiempo real. Combino una ejecución técnica sólida con materiales PBR y una presentación visual realista, siempre adaptada a las necesidades del cliente.</span></p>
-          <p class="text-apple-gray font-light leading-relaxed text-base sm:text-lg mb-6 sm:mb-8 reveal reveal-delay-3 active"><br></p>
-          <div class="grid grid-cols-3 gap-4 sm:gap-6 reveal reveal-delay-4 active">
-            <div>
-              <p class="text-2xl sm:text-3xl md:text-4xl font-bold text-apple-dark"><br></p></div><div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SERVICIOS ==================== -->
-  <section id="servicios" class="py-16 sm:py-20 md:py-24 lg:py-32 px-4 sm:px-6 bg-apple-light">
-    <div class="max-w-[980px] mx-auto">
-      <div class="text-center mb-10 sm:mb-12 md:mb-16">
-        <p class="text-apple-blue text-xs font-semibold tracking-widest uppercase mb-3 reveal active" data-i18n="Servicios" data-i18n-en="Services">Servicios</p>
-        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight reveal reveal-delay-1 active" data-i18n="Servicios de modelado y visualización 3D" data-i18n-en="3D modeling and visualization services">Servicios de modelado y visualización 3D</h2>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.06),0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-500 hover:-translate-y-1 reveal active">
-          <span class="text-3xl sm:text-4xl font-bold text-apple-light tracking-tighter leading-none">01</span>
-          <h3 class="text-base sm:text-lg font-semibold text-apple-dark mt-3 sm:mt-4 mb-2 tracking-tight" data-i18n="Modelado 3D a medida" data-i18n-en="Custom 3D modeling">Modelado 3D a medida</h3>
-          <p class="text-apple-gray text-sm font-light leading-relaxed"><span data-i18n="Creación de maquinaria, productos, piezas técnicas y assets hard-surface a partir de planos, referencias o conceptos." data-i18n-en="Creation of machinery, products, technical parts and hard-surface assets from drawings, references or concepts.">Creación de maquinaria, productos, piezas técnicas y assets hard-surface a partir de planos, referencias o conceptos.</span></p>
-        </div>
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.06),0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-500 hover:-translate-y-1 reveal reveal-delay-1 active">
-          <span class="text-3xl sm:text-4xl font-bold text-apple-light tracking-tighter leading-none">02</span>
-          <h3 class="text-base sm:text-lg font-semibold text-apple-dark mt-3 sm:mt-4 mb-2 tracking-tight" data-i18n="Conversión y optimización CAD" data-i18n-en="CAD conversion and optimization">Conversión y optimización CAD</h3>
-          <p class="text-apple-gray text-sm font-light leading-relaxed"><span data-i18n="Preparación de geometría técnica con topología limpia, UVs, LODs y estructura lista para producción." data-i18n-en="Technical geometry preparation with clean topology, UVs, LODs and a production-ready structure.">Preparación de geometría técnica con topología limpia, UVs, LODs y estructura lista para producción.</span></p>
-        </div>
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.06),0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-500 hover:-translate-y-1 reveal reveal-delay-2 active">
-          <span class="text-3xl sm:text-4xl font-bold text-apple-light tracking-tighter leading-none">03</span>
-          <h3 class="text-base sm:text-lg font-semibold text-apple-dark mt-3 sm:mt-4 mb-2 tracking-tight" data-i18n="Materiales PBR" data-i18n-en="PBR materials">Materiales PBR</h3>
-          <p class="text-apple-gray text-sm font-light leading-relaxed"><span data-i18n="Texturas y materiales físicamente coherentes que aportan detalle, realismo y consistencia visual." data-i18n-en="Physically based textures and materials that add detail, realism and visual consistency.">Texturas y materiales físicamente coherentes que aportan detalle, realismo y consistencia visual.</span></p>
-        </div>
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.06),0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-500 hover:-translate-y-1 reveal reveal-delay-1 active">
-          <span class="text-3xl sm:text-4xl font-bold text-apple-light tracking-tighter leading-none">04</span>
-          <h3 class="text-base sm:text-lg font-semibold text-apple-dark mt-3 sm:mt-4 mb-2 tracking-tight" data-i18n="Visualización de producto" data-i18n-en="Product visualization">Visualización de producto</h3>
-          <p class="text-apple-gray text-sm font-light leading-relaxed"><span data-i18n="Renders fotorrealistas y animaciones para presentar productos, maquinaria y diseños con claridad." data-i18n-en="Photorealistic renders and animations that present products, machinery and designs clearly.">Renders fotorrealistas y animaciones para presentar productos, maquinaria y diseños con claridad.</span></p>
-        </div>
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.06),0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-500 hover:-translate-y-1 reveal reveal-delay-2 active">
-          <span class="text-3xl sm:text-4xl font-bold text-apple-light tracking-tighter leading-none">05</span>
-          <h3 class="text-base sm:text-lg font-semibold text-apple-dark mt-3 sm:mt-4 mb-2 tracking-tight" data-i18n="Assets 3D para tiempo real" data-i18n-en="Real-time 3D assets">Assets 3D para tiempo real</h3>
-          <p class="text-apple-gray text-sm font-light leading-relaxed"><span data-i18n="Modelos optimizados para Unreal Engine, experiencias XR, simulación y aplicaciones interactivas." data-i18n-en="Optimized models for Unreal Engine, XR experiences, simulation and interactive applications.">Modelos optimizados para Unreal Engine, experiencias XR, simulación y aplicaciones interactivas.</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CONTACTO ==================== -->
-  <section id="contacto" class="py-16 sm:py-20 md:py-24 lg:py-32 px-4 sm:px-6 bg-apple-light">
-    <div class="max-w-[680px] mx-auto text-center">
-      <p class="text-apple-blue text-xs font-semibold tracking-widest uppercase mb-3 reveal active" data-i18n="Contacto" data-i18n-en="Contact">Contacto</p>
-      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-3 sm:mb-4 reveal reveal-delay-1 active" data-i18n="Hablemos de tu proyecto." data-i18n-en="Let's talk about your project.">Hablemos de tu proyecto.</h2>
-      <p class="text-apple-gray text-base sm:text-lg font-light mb-8 sm:mb-10 md:mb-12 reveal reveal-delay-2 active"><span data-i18n="¿Necesitas desarrollar un modelo 3D a medida, preparar un CAD o producir imágenes de tu producto? Cuéntame el proyecto y respondo en menos de 24 horas." data-i18n-en="Need a custom 3D model developed, CAD data prepared or product visuals produced? Tell me about the project and I'll reply within 24 hours.">¿Necesitas desarrollar un modelo 3D a medida, preparar un CAD o producir imágenes de tu producto? Cuéntame el proyecto y respondo en menos de 24 horas.</span></p>
-
-      <form id="contactForm" class="text-left space-y-4 sm:space-y-5 reveal reveal-delay-3 active" action="https://formspree.io/f/xykryenq" method="POST">
-        <div id="formFields">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-            <div>
-              <label for="name" class="block text-xs font-medium text-apple-gray mb-1.5 sm:mb-2" data-i18n="Nombre" data-i18n-en="Name">Nombre</label>
-              <input type="text" id="name" name="name" required="" placeholder="Tu nombre" data-ph-en="Your name" class="w-full px-4 py-3.5 sm:py-3 bg-white border border-black/10 rounded-xl text-sm placeholder:text-apple-gray/40 focus:outline-none focus:ring-2 focus:ring-apple-blue/30 focus:border-apple-blue transition-all duration-300 min-h-[44px]">
-            </div>
-            <div>
-              <label for="email" class="block text-xs font-medium text-apple-gray mb-1.5 sm:mb-2">Email</label>
-              <input type="email" id="email" name="email" required="" placeholder="tu@email.com" class="w-full px-4 py-3.5 sm:py-3 bg-white border border-black/10 rounded-xl text-sm placeholder:text-apple-gray/40 focus:outline-none focus:ring-2 focus:ring-apple-blue/30 focus:border-apple-blue transition-all duration-300 min-h-[44px]">
-            </div>
-          </div>
-          <div class="mt-4 sm:mt-5">
-            <label for="subject" class="block text-xs font-medium text-apple-gray mb-1.5 sm:mb-2" data-i18n="Asunto" data-i18n-en="Subject">Asunto</label>
-            <input type="text" id="subject" name="subject" placeholder="¿De qué quieres hablar?" data-ph-en="What would you like to discuss?" class="w-full px-4 py-3.5 sm:py-3 bg-white border border-black/10 rounded-xl text-sm placeholder:text-apple-gray/40 focus:outline-none focus:ring-2 focus:ring-apple-blue/30 focus:border-apple-blue transition-all duration-300 min-h-[44px]">
-          </div>
-          <div class="mt-4 sm:mt-5">
-            <label for="message" class="block text-xs font-medium text-apple-gray mb-1.5 sm:mb-2" data-i18n="Mensaje" data-i18n-en="Message">Mensaje</label>
-            <textarea id="message" name="message" rows="5" required="" placeholder="Cuéntame los detalles de tu proyecto..." data-ph-en="Tell me about your project details..." class="w-full px-4 py-3.5 sm:py-3 bg-white border border-black/10 rounded-xl text-sm placeholder:text-apple-gray/40 focus:outline-none focus:ring-2 focus:ring-apple-blue/30 focus:border-apple-blue transition-all duration-300 resize-none min-h-[120px]"></textarea>
-          </div>
-          <div id="formErrorMsg" class="hidden text-center text-red-500 text-sm mb-2"><span data-i18n="Error al enviar. Inténtalo de nuevo." data-i18n-en="Error sending. Please try again.">Error al enviar. Inténtalo de nuevo.</span></div>
-          <div class="text-center pt-2 sm:pt-3 mt-4 sm:mt-5">
-            <button type="submit" class="bg-apple-blue hover:bg-apple-blueHover text-white text-sm font-medium px-8 sm:px-10 py-3 sm:py-3.5 rounded-full transition-all duration-300 hover:scale-105 inline-flex items-center gap-2 min-h-[44px]">
-              <span data-i18n="Enviar mensaje" data-i18n-en="Send message">Enviar mensaje</span>
-              <iconify-icon icon="lucide:send" width="15" height="15"></iconify-icon>
-            </button>
-          </div>
-        </div>
-        <div id="formSuccess" class="hidden mt-8 p-6 bg-green-50 border border-green-200 rounded-2xl text-center">
-          <iconify-icon icon="lucide:check-circle" width="32" height="32" class="text-green-500 mb-2"></iconify-icon>
-          <p class="text-green-800 font-medium" data-i18n="¡Mensaje enviado!" data-i18n-en="Message sent!">¡Mensaje enviado!</p>
-          <p class="text-green-600 text-sm mt-1" data-i18n="Te responderé lo antes posible." data-i18n-en="I'll get back to you as soon as possible.">Te responderé lo antes posible.</p>
-        </div>
-      </form>
-
-      <div class="mt-12 sm:mt-16 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 reveal reveal-delay-4 active">
-        <a href="mailto:hello@antonprods.com" class="flex items-center gap-2 text-apple-gray hover:text-apple-dark transition-colors duration-300 text-sm min-h-[44px]">
-          <iconify-icon icon="lucide:mail" width="16" height="16"></iconify-icon>
-          hello@antonprods.com&nbsp;&nbsp;
+      <div class="projects">
+        <a class="proj reveal" href="#proyecto-industrial" data-open="proyecto-industrial" aria-haspopup="dialog">
+          <div class="media"><img src="img/visualizacion-industrial-generador-01-640.webp" srcset="img/visualizacion-industrial-generador-01-640.webp 640w, img/visualizacion-industrial-generador-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Render 3D de un generador industrial" data-en-alt="3D render of an industrial generator" loading="lazy" decoding="async" width="640" height="360"></div>
+          <div class="meta"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="cat" data-en="Renders · CAD">Renders · CAD</span></div>
+        </a>
+        <a class="proj reveal" href="#proyecto-reloj" data-open="proyecto-reloj" aria-haspopup="dialog">
+          <div class="media"><img src="img/modelado-3d-reloj-02-640.webp" srcset="img/modelado-3d-reloj-02-640.webp 640w, img/modelado-3d-reloj-02-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Visualización 3D de un reloj cronógrafo de acero" data-en-alt="3D visualization of a steel chronograph watch" loading="lazy" decoding="async" width="640" height="360"></div>
+          <div class="meta"><h3 data-en="Chronograph watch">Reloj cronógrafo</h3><span class="cat" data-en="Product · Real-time">Producto · Real-time</span></div>
+        </a>
+        <a class="proj reveal" href="#proyecto-jordan" data-open="proyecto-jordan" aria-haspopup="dialog">
+          <div class="media"><img src="img/modelado-3d-zapatilla-jordan-01-640.webp" srcset="img/modelado-3d-zapatilla-jordan-01-640.webp 640w, img/modelado-3d-zapatilla-jordan-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Modelo 3D de una zapatilla Jordan roja" data-en-alt="3D model of a red Jordan sneaker" loading="lazy" decoding="async" width="640" height="360"></div>
+          <div class="meta"><h3 data-en="Jordan sneaker">Zapatilla Jordan</h3><span class="cat" data-en="Product · VR">Producto · VR</span></div>
+        </a>
+        <a class="proj reveal" href="#proyecto-tous" data-open="proyecto-tous" aria-haspopup="dialog">
+          <div class="media"><img src="img/tous-manifesto-entorno-3d-01-640.webp" srcset="img/tous-manifesto-entorno-3d-01-640.webp 640w, img/tous-manifesto-entorno-3d-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Entorno 3D de la experiencia TOUS Manifesto" data-en-alt="3D environment of the TOUS Manifesto experience" loading="lazy" decoding="async" width="640" height="360"></div>
+          <div class="meta"><h3>TOUS Manifesto</h3><span class="cat" data-en="Environment · VR">Entorno · VR</span></div>
+        </a>
+        <a class="proj reveal" href="#proyecto-interiores" data-open="proyecto-interiores" aria-haspopup="dialog">
+          <div class="media"><img src="img/visualizacion-interiores-3d-01-640.webp" srcset="img/visualizacion-interiores-3d-01-640.webp 640w, img/visualizacion-interiores-3d-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Render 3D fotorrealista de una cocina" data-en-alt="Photorealistic 3D render of a kitchen" loading="lazy" decoding="async" width="640" height="360"></div>
+          <div class="meta"><h3 data-en="Interiors">Interiores</h3><span class="cat">Archviz</span></div>
         </a>
       </div>
     </div>
   </section>
 
-  <footer class="bg-apple-dark text-white/40 py-6 sm:py-8 px-4 sm:px-6 mt-auto">
-    <div class="max-w-[980px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-      <p class="text-xs text-center sm:text-left"><span data-i18n="© 2026 AntonProds. Todos los derechos reservados." data-i18n-en="© 2026 AntonProds. All rights reserved.">© 2026 AntonProds. Todos los derechos reservados.</span></p>
-      <div class="flex items-center gap-5 sm:gap-6">
-        <a href="https://www.linkedin.com/in/fernando3dartist/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors duration-300 min-h-[44px] flex items-center" aria-label="LinkedIn">
-          <iconify-icon icon="lucide:linkedin" width="16" height="16"></iconify-icon>
-        </a>
-        <a href="https://www.artstation.com/antonart" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors duration-300 min-h-[44px] flex items-center" aria-label="ArtStation">
-          <iconify-icon icon="simple-icons:artstation" width="16" height="16"></iconify-icon>
-        </a>
+  <!-- SERVICIOS -->
+  <section class="alt" id="servicios" aria-labelledby="servicios-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title" id="servicios-title" data-en="Make your products easier to understand — and to sell">Haz que tus productos se entiendan y se vendan mejor</h2>
+        <p class="lead" data-en="3D visual content that strengthens how your products are presented and sold.">Contenido visual 3D para potenciar la presentación y comercialización de tus productos.</p>
+      </div>
+      <div class="services">
+        <article class="svc reveal">
+          <span class="ico"><svg class="i"><use href="#i-image"/></svg></span>
+          <h3 data-en="Photorealistic visualization">Visualización fotorrealista</h3>
+          <p data-en="Present your products with high-quality images for catalogs, websites, campaigns and trade fairs — no photo shoots needed.">Presenta tus productos con imágenes de alta calidad para catálogos, webs, campañas y ferias, sin depender de sesiones fotográficas.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="ico"><svg class="i"><use href="#i-cad"/></svg></span>
+          <h3 data-en="From CAD to visual content">Del CAD al contenido visual</h3>
+          <p data-en="I turn your engineering files into visual assets ready for marketing and sales, making the most of your existing designs.">Transformo tus archivos de ingeniería en recursos visuales listos para marketing y ventas, aprovechando los diseños existentes.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="ico"><svg class="i"><use href="#i-cursor"/></svg></span>
+          <h3 data-en="Interactive 3D">3D interactivo</h3>
+          <p data-en="Optimized 3D models for configurators, interactive presentations and immersive product experiences.">Modelos 3D optimizados para configuradores, presentaciones interactivas y experiencias inmersivas de producto.</p>
+        </article>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- ==================== MODALS ==================== -->
+  <!-- PROCESO -->
+  <section aria-labelledby="proceso-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title" id="proceso-title" data-en="How we work">Cómo trabajamos</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3 data-en="Send your files">Envíame tus archivos</h3><p data-en="CAD, drawings or photos.">CAD, planos o fotos.</p></li>
+        <li class="reveal"><h3 data-en="Fixed quote">Presupuesto cerrado</h3><p data-en="Scope, deadline and price.">Alcance, plazo y precio.</p></li>
+        <li class="reveal"><h3 data-en="Reviews">Revisiones</h3><p data-en="You approve every step.">Validas cada avance.</p></li>
+        <li class="reveal"><h3 data-en="Delivery">Entrega</h3><p data-en="Ready to use.">Listo para usar.</p></li>
+      </ol>
+    </div>
+  </section>
 
-  <!-- MODAL 1: Visualización industrial -->
-  <div id="modal1" class="modal-overlay fixed inset-0 z-[100] bg-black/60 nav-blur flex items-start justify-center overflow-y-auto" onclick="if(event.target===this)closeModal()">
-    <div class="modal-panel bg-white w-full max-w-[95%] sm:max-w-[90%] md:max-w-[860px] my-4 sm:my-8 md:my-16 mx-2 sm:mx-4 rounded-2xl overflow-hidden shadow-2xl">
-      <div class="relative aspect-[16/9] overflow-hidden">
-        <img src="Side_A.jpg" alt="Visualización 3D de maquinaria industrial" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        <button onclick="closeModal()" class="absolute top-3 sm:top-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-black/40 hover:bg-black/60 nav-blur rounded-full flex items-center justify-center text-white transition-colors duration-200">
-          <iconify-icon icon="lucide:x" width="16" height="16"></iconify-icon>
-        </button>
-      </div><div class="p-5 sm:p-8 md:p-10 lg:p-12">
-        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-3 sm:mb-4" data-i18n="Visualización Industrial" data-i18n-en="Industrial Visualization">Visualización Industrial</h2>
-        <div class="project-details">
-          <p class="project-tags" data-i18n="CAD · MODELADO 3D · PBR · VISUALIZACIÓN DE PRODUCTO" data-i18n-en="CAD · 3D MODELING · PBR · PRODUCT VISUALIZATION">CAD · MODELADO 3D · PBR · VISUALIZACIÓN DE PRODUCTO</p>
-          <div class="project-copy">
-            <p data-i18n="Visualización 3D de maquinaria y producto industrial orientada a transformar modelos técnicos y archivos CAD en imágenes claras, atractivas y preparadas para comunicación comercial." data-i18n-en="3D visualization of industrial machinery and products, transforming technical models and CAD files into clear, compelling images for commercial communication.">Visualización 3D de maquinaria y producto industrial orientada a transformar modelos técnicos y archivos CAD en imágenes claras, atractivas y preparadas para comunicación comercial.</p>
-            <p data-i18n="El trabajo abarca desde la limpieza, optimización y adaptación de geometría CAD hasta el modelado de elementos adicionales, creación de materiales PBR, iluminación y renderizado final, manteniendo la precisión técnica del producto y mejorando su presentación visual." data-i18n-en="The work covers cleaning, optimizing and adapting CAD geometry, modeling additional elements, creating PBR materials, lighting and final rendering, preserving the technical accuracy of the product while enhancing its visual presentation.">El trabajo abarca desde la limpieza, optimización y adaptación de geometría CAD hasta el modelado de elementos adicionales, creación de materiales PBR, iluminación y renderizado final, manteniendo la precisión técnica del producto y mejorando su presentación visual.</p>
-            <p data-i18n="Los modelos pueden prepararse tanto para renders de alta calidad como para su utilización en aplicaciones interactivas y entornos real-time." data-i18n-en="Models can be prepared for both high-quality renders and use in interactive applications and real-time environments.">Los modelos pueden prepararse tanto para renders de alta calidad como para su utilización en aplicaciones interactivas y entornos real-time.</p>
+  <!-- SOBRE MÍ -->
+  <section class="alt" id="sobre-mi" aria-labelledby="sobre-title">
+    <div class="wrap about">
+      <figure class="portrait reveal">
+        <img src="img/fernando-anton-artista-3d-480.webp" srcset="img/fernando-anton-artista-3d-480.webp 480w, img/fernando-anton-artista-3d-900.webp 900w" sizes="(min-width:860px) 420px, 90vw" alt="Fernando Antón, experto en visualización 3D" data-en-alt="Fernando Antón, 3D visualization expert" loading="lazy" decoding="async" width="900" height="1125">
+      </figure>
+      <div class="text reveal">
+        <h2 class="title" id="sobre-title" data-en="Hi, I'm Fernando Antón">Hola, soy Fernando Antón</h2>
+        <p data-en="I've always been fascinated by how a good image can transform the way we perceive a product.">Siempre me ha fascinado cómo una buena imagen puede transformar la manera en que percibimos un producto.</p>
+        <p data-en="Since 2020 I've been working in 3D, combining my passion for design, technology and detail with creating visual solutions for companies.">Desde 2020 me dedico al mundo del 3D, combinando mi pasión por el diseño, la tecnología y el detalle con la creación de soluciones visuales para empresas.</p>
+        <p data-en="With ANTON PRODS I want to help brands show the true potential of their products, making complex things easy to understand and appealing to look at.">Con ANTON PRODS quiero ayudar a las marcas a mostrar el verdadero potencial de sus productos, haciendo que lo complejo resulte sencillo de entender y atractivo de ver.</p>
+        <p data-en="I like working closely with clients, understanding what each one needs and caring for every project as if it were my own.">Me gusta trabajar de forma cercana, entender las necesidades de cada cliente y cuidar cada proyecto como si fuera propio.</p>
+        <p data-en="No middlemen, with direct communication and a shared goal: achieving the best possible result.">Sin intermediarios, con una comunicación directa y un objetivo común: conseguir el mejor resultado posible.</p>
+        <div class="row">
+          <a class="btn btn-line" href="https://www.linkedin.com/in/fernando3dartist/" target="_blank" rel="noopener"><svg class="i"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          <a class="btn btn-line" href="https://www.artstation.com/antonprods" target="_blank" rel="noopener"><svg class="i"><use href="#i-artstation"/></svg>ArtStation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title" id="faq-title" data-en="FAQ">Preguntas frecuentes</h2>
+        <p class="lead" data-en="Everything you need to know before getting started.">Todo lo que necesitas saber antes de empezar.</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary><span data-en="How much does a project cost?">¿Cuánto cuesta un proyecto?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="The price depends on the complexity of the product, the resources available and the type of content you need. Before we start, you&#x27;ll receive a personalized, no-obligation quote with a clearly defined scope of work.">El precio depende de la complejidad del producto, los recursos disponibles y el tipo de contenido que necesites. Antes de empezar, recibirás un presupuesto personalizado y sin compromiso, con el alcance del trabajo claramente definido.</p>
+        </details>
+        <details>
+          <summary><span data-en="What do I need to send you?">¿Qué necesito enviarte?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="You can send me CAD files, 3D models, drawings, photos or visual references. You don&#x27;t need to have everything ready: I&#x27;ll help you identify what we need to develop the project.">Puedes facilitarme archivos CAD, modelos 3D, planos, fotografías o referencias visuales. No necesitas tener todo preparado: te ayudaré a identificar qué necesitamos para desarrollar el proyecto.</p>
+        </details>
+        <details>
+          <summary><span data-en="How long does a project take?">¿Cuánto tiempo tarda un proyecto?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="The timeline depends on the complexity and volume of work. Before starting, we&#x27;ll agree on a delivery date so you can plan your sales activities in advance.">El plazo depende de la complejidad y del volumen de trabajo. Antes de comenzar, acordaremos una fecha de entrega para que puedas organizar tus acciones comerciales con antelación.</p>
+        </details>
+        <details>
+          <summary><span data-en="Do I need a 3D model of my product?">¿Necesito tener un modelo 3D de mi producto?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="Not necessarily. I can also work from photos, drawings and references, as long as we have enough information to represent the product accurately.">No necesariamente. También puedo trabajar a partir de fotografías, planos y referencias, siempre que dispongamos de suficiente información para representar el producto correctamente.</p>
+        </details>
+        <details>
+          <summary><span data-en="What is the work process like?">¿Cómo es el proceso de trabajo?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="First we define your needs and the project goals. Then I prepare a quote and, once approved, I start production, sharing progress to make sure the result meets your expectations.">Primero definimos tus necesidades y los objetivos del proyecto. Después, preparo una propuesta económica y, una vez aprobada, comienzo la producción, compartiendo avances para asegurarnos de que el resultado cumple tus expectativas.</p>
+        </details>
+        <details>
+          <summary><span data-en="Can I request changes?">¿Puedo solicitar modificaciones?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="Yes. During the project you can review progress and request adjustments within the scope and revisions agreed in the quote.">Sí. Durante el desarrollo del proyecto podrás revisar los avances y solicitar ajustes dentro del alcance y las revisiones acordadas en el presupuesto.</p>
+        </details>
+        <details>
+          <summary><span data-en="Do you work with confidential information?">¿Trabajas con información confidencial?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="Yes. If your project requires confidentiality, we can sign a non-disclosure agreement (NDA) before you share sensitive documentation.">Sí. Si tu proyecto requiere confidencialidad, podemos firmar un acuerdo de confidencialidad (NDA) antes de compartir documentación sensible.</p>
+        </details>
+        <details>
+          <summary><span data-en="Can I use the images across different media?">¿Puedo utilizar las imágenes en diferentes medios?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="The content can be prepared for catalogs, websites, social media, sales presentations or trade fairs. Formats and usage rights are agreed according to the project&#x27;s needs.">El contenido puede prepararse para catálogos, páginas web, redes sociales, presentaciones comerciales o ferias. Los formatos y derechos de uso se acuerdan según las necesidades del proyecto.</p>
+        </details>
+        <details>
+          <summary><span data-en="Do you work with companies in other countries?">¿Trabajas con empresas de otros países?</span><svg class="i"><use href="#i-plus"/></svg></summary>
+          <p data-en="Yes. I work remotely with companies in Spain and internationally, keeping direct communication throughout the project.">Sí. Trabajo de forma remota con empresas nacionales e internacionales, manteniendo una comunicación directa durante todo el proyecto.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="alt" id="contacto" aria-labelledby="contacto-title">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <div class="head">
+          <h2 class="title" id="contacto-title" data-en="Let's talk about your project">Hablemos de tu proyecto</h2>
+          <p class="lead" data-en="Tell me what you need and we'll find the best visual solution for your product.">Cuéntame qué necesitas y encontraremos la solución visual más adecuada para tu producto.</p>
+        </div>
+
+        <form class="card-form" id="contactForm" action="https://formspree.io/f/xykryenq" method="POST"
+              data-sending="Enviando…" data-en-data-sending="Sending…"
+              data-error="No se pudo enviar. Inténtalo de nuevo o escríbeme a hello@antonprods.com." data-en-data-error="Couldn't send. Please try again or email hello@antonprods.com.">
+          <div id="formFields">
+            <input type="hidden" name="_subject" value="Nueva solicitud de presupuesto – antonprods.com" data-en-value="New quote request – antonprods.com (EN)">
+            <div class="hp" aria-hidden="true"><label for="_gotcha">No rellenar</label><input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <div class="fgrid">
+              <div>
+                <label for="name" data-en="Name">Nombre</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="company"><span data-en="Company">Empresa</span> <span class="opt" data-en="(optional)">(opcional)</span></label>
+                <input id="company" name="company" type="text" autocomplete="organization">
+              </div>
+              <div>
+                <label for="type"><span data-en="What do you need?">¿Qué necesitas?</span> <span class="opt" data-en="(optional)">(opcional)</span></label>
+                <select id="type" name="project_type">
+                  <option value="" data-en="Select an option">Selecciona una opción</option>
+                  <option value="Visualización fotorrealista" data-en="Photorealistic visualization">Visualización fotorrealista</option>
+                  <option value="Del CAD al contenido visual" data-en="From CAD to visual content">Del CAD al contenido visual</option>
+                  <option value="3D interactivo" data-en="Interactive 3D">3D interactivo</option>
+                  <option value="Otro" data-en="Other">Otro</option>
+                </select>
+              </div>
+              <div class="full">
+                <label for="message" data-en="Tell me what you need">Cuéntame qué necesitas</label>
+                <textarea id="message" name="message" required placeholder="Háblame de tu producto, tu idea o lo que te gustaría conseguir. No necesitas tener todos los detalles definidos." data-en-placeholder="Tell me about your product, your idea or what you'd like to achieve. You don't need to have every detail defined."></textarea>
+              </div>
+              <div class="full">
+                <label for="files"><span data-en="Link to files">Enlace a archivos</span> <span class="opt" data-en="(optional)">(opcional)</span></label>
+                <input id="files" name="files_link" type="url" inputmode="url" placeholder="WeTransfer, Drive, Dropbox…">
+              </div>
+              <div class="full">
+                <label class="check"><input type="checkbox" name="privacy" value="accepted" required><span data-en="I have read the &lt;a href=&quot;privacy.html&quot;&gt;privacy policy&lt;/a&gt;.">He leído la <a href="privacidad.html">política de privacidad</a>.</span></label>
+              </div>
+            </div>
+            <div class="form-foot">
+              <button class="btn btn-primary" type="submit" id="submitBtn"><span data-en="Request a quote">Solicitar presupuesto</span><svg class="i"><use href="#i-send"/></svg></button>
+              <small data-en="No obligation">Sin compromiso</small>
+            </div>
+            <p class="status" id="formStatus" role="status" aria-live="polite"></p>
           </div>
-          <dl class="project-credits">
-            <div><dt data-i18n="Modelado y visualización 3D:" data-i18n-en="3D modeling and visualization:">Modelado y visualización 3D:</dt> <dd>ANTONPRODS</dd></div>
-          </dl>
-          <p class="project-note" data-i18n="Los modelos y trabajos 3D mostrados son de mi autoría. El vídeo incluido en esta sección ha sido producido por un tercero y se utiliza únicamente como material de presentación." data-i18n-en="The 3D models and work shown are my own. The video included in this section was produced by a third party and is used solely for presentation purposes.">Los modelos y trabajos 3D mostrados son de mi autoría. El vídeo incluido en esta sección ha sido producido por un tercero y se utiliza únicamente como material de presentación.</p>
-        </div>
+          <div class="ok-box" id="formSuccess" hidden tabindex="-1">
+            <svg class="i"><use href="#i-check-circle"/></svg>
+            <h3 data-en="Request sent!">¡Solicitud enviada!</h3>
+            <p data-en="I'll get back to you within 24 hours.">Te responderé en menos de 24 horas.</p>
+          </div>
+          <ul class="perks">
+            <li><svg class="i"><use href="#i-check-circle"/></svg><span data-en="Personal attention">Atención personalizada</span></li>
+            <li><svg class="i"><use href="#i-check-circle"/></svg><span data-en="Direct communication">Comunicación directa</span></li>
+            <li><svg class="i"><use href="#i-check-circle"/></svg><span data-en="No obligation">Sin compromiso</span></li>
+          </ul>
+        </form>
 
-        <div class="aspect-video rounded-xl overflow-hidden mb-6 sm:mb-8">
-          <iframe src="https://www.youtube.com/embed/u3Ynf-xGlGE" class="w-full h-full" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" title="Vídeo de visualización 3D industrial"></iframe>
-        </div>
-        <div class="grid grid-cols-2 gap-2 sm:gap-3">
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="Side_A.jpg" alt="Vista lateral de maquinaria industrial renderizada en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="Side_B.jpg" alt="Segunda vista de visualización 3D industrial" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="Side_D.jpg" alt="Detalle técnico de maquinaria modelada en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="Container_A.jpg" alt="Contenedor industrial preparado para visualización 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-        </div>
+        <p class="mail-alt"><span data-en="Prefer email? Write to me at">¿Prefieres el email? Escríbeme a</span> <a href="mailto:hello@antonprods.com"><svg class="i"><use href="#i-mail"/></svg>hello@antonprods.com</a></p>
       </div>
     </div>
-  </div>
+  </section>
+</main>
 
-  <!-- MODAL 2: Nike Jordan -->
-  <div id="modal2" class="modal-overlay fixed inset-0 z-[100] bg-black/60 nav-blur flex items-start justify-center overflow-y-auto" onclick="if(event.target===this)closeModal()">
-    <div class="modal-panel bg-white w-full max-w-[95%] sm:max-w-[90%] md:max-w-[860px] my-4 sm:my-8 md:my-16 mx-2 sm:mx-4 rounded-2xl overflow-hidden shadow-2xl">
-      <div class="relative aspect-[16/9] overflow-hidden bg-black">
-        <img src="fernando-anton-r-jordan-roja-01.jpg" alt="Render 3D de zapatilla Nike Jordan roja" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        <button onclick="closeModal()" class="absolute top-3 sm:top-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-black/40 hover:bg-black/60 nav-blur rounded-full flex items-center justify-center text-white transition-colors duration-200">
-          <iconify-icon icon="lucide:x" width="16" height="16"></iconify-icon>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ANTON PRODS"><img src="img/logo-antonprods-blanco.png" alt="ANTON PRODS" width="240" height="170" loading="lazy"></a>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Fernando Antón</span>
+      <a href="aviso-legal.html" data-en-href="legal-notice.html" data-en="Legal notice">Aviso legal</a>
+      <a href="privacidad.html" data-en-href="privacy.html" data-en="Privacy">Privacidad</a>
+    </div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/fernando3dartist/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+      <a href="https://www.artstation.com/antonprods" target="_blank" rel="noopener" aria-label="ArtStation"><svg class="i"><use href="#i-artstation"/></svg></a>
+      <a href="mailto:hello@antonprods.com" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<a class="btn btn-primary sticky-cta" id="stickyCta" href="#contacto" data-cta="sticky" data-en="Get a quote">Solicitar presupuesto</a>
+
+<!-- FICHAS DE PROYECTO -->
+
+<dialog id="proyecto-industrial" aria-labelledby="t-industrial">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/visualizacion-industrial-generador-01-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat" data-en="Renders · CAD · Industrial">Renders · CAD · Industrial</p>
+      <h2 id="t-industrial" data-en="Industrial machinery">Maquinaria industrial</h2>
+      <p class="copy" data-en="Engineering CAD turned into clear, attractive visuals for catalogs and sales presentations — keeping every technical detail accurate.">CAD de ingeniería convertido en imágenes claras y atractivas para catálogo y presentaciones comerciales, manteniendo la precisión técnica.</p>
+      <dl class="facts">
+        <div><dt data-en="Challenge">Reto</dt><dd data-en="Make technical CAD look great in sales material.">Que un CAD técnico luzca en material de venta.</dd></div>
+        <div><dt data-en="My role">Mi papel</dt><dd data-en="CAD cleanup, materials, lighting, rendering.">Limpieza CAD, materiales, iluminación, render.</dd></div>
+        <div><dt data-en="Use">Uso</dt><dd data-en="Catalog and sales presentations.">Catálogo y presentaciones comerciales.</dd></div>
+      </dl>
+      <div class="video" data-video="u3Ynf-xGlGE">
+        <button type="button" aria-label="Reproducir vídeo" data-en-aria-label="Play video">
+          <img src="img/visualizacion-industrial-generador-02-640.webp" alt="" loading="lazy" width="640" height="360">
+          <span class="play"><svg class="i"><use href="#i-play"/></svg></span>
         </button>
       </div>
-      <div class="p-5 sm:p-8 md:p-10 lg:p-12"><h2 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-3 sm:mb-4" data-i18n="Nike Jordan" data-i18n-en="Nike Jordan">Nike Jordan</h2>
-        <div class="project-details">
-          <p class="project-tags" data-i18n="MODELADO 3D · PBR · REAL-TIME · VR" data-i18n-en="3D MODELING · PBR · REAL-TIME · VR">MODELADO 3D · PBR · REAL-TIME · VR</p>
-          <div class="project-copy">
-            <p data-i18n="Assets 3D de calzado desarrollados durante mi etapa en Extendra para su uso en aplicaciones inmersivas, entornos virtuales y showrooms VR." data-i18n-en="3D footwear assets developed during my time at Extendra for use in immersive applications, virtual environments and VR showrooms.">Assets 3D de calzado desarrollados durante mi etapa en Extendra para su uso en aplicaciones inmersivas, entornos virtuales y showrooms VR.</p>
-            <p data-i18n="El trabajo se centró en trasladar los productos originales a assets optimizados para tiempo real, manteniendo sus formas, materiales e identidad visual." data-i18n-en="The work focused on translating the original products into assets optimized for real-time use, preserving their shapes, materials and visual identity.">El trabajo se centró en trasladar los productos originales a assets optimizados para tiempo real, manteniendo sus formas, materiales e identidad visual.</p>
-            <p data-i18n="Mi trabajo incluyó modelado 3D, topología, UVs, materiales PBR y preparación para real-time." data-i18n-en="My work included 3D modeling, topology, UVs, PBR materials and preparation for real-time use.">Mi trabajo incluyó modelado 3D, topología, UVs, materiales PBR y preparación para real-time.</p>
-          </div>
-          <dl class="project-credits">
-            <div><dt data-i18n="Producido en:" data-i18n-en="Produced at:">Producido en:</dt> <dd>Extendra</dd></div>
-            <div><dt data-i18n="Artista 3D:" data-i18n-en="3D artist:">Artista 3D:</dt> <dd>ANTONPRODS</dd></div>
-            <div><dt data-i18n="Lead Artist:" data-i18n-en="Lead Artist:">Lead Artist:</dt> <dd><a href="https://www.artstation.com/manuelpuchau" target="_blank" rel="noopener noreferrer">Manuel Puchau</a></dd></div>
-          </dl>
-        </div>
-
-        <div class="grid grid-cols-2 gap-2 sm:gap-3">
-          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-black"><img src="fernando-anton-r-jordan-roja-01.jpg" alt="Vista en ángulo de zapatilla Nike Jordan renderizada en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-black"><img src="fernando-anton-r-jordan-roja-01.jpg" alt="Detalle del modelado 3D de zapatilla Nike Jordan" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-black"><img src="fernando-anton-r-jordan-roja-02.jpg" alt="Suela de zapatilla Nike Jordan modelada y renderizada en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-black"><img src="fernando-anton-r-jordan-roja-06.jpg" alt="Vista lateral de zapatilla Nike Jordan en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-        </div>
+      <p class="note" data-en="3D work by ANTON PRODS. Video produced by a third party.">Trabajo 3D de ANTON PRODS. Vídeo producido por un tercero.</p>
+      <div class="gallery">
+        <button data-full="img/visualizacion-industrial-generador-01-1920.webp"><img src="img/visualizacion-industrial-generador-01-640.webp" alt="Generador industrial en 3D, vista lateral" data-en-alt="3D industrial generator, side view" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-industrial-generador-02-1920.webp"><img src="img/visualizacion-industrial-generador-02-640.webp" alt="Segunda vista del generador industrial" data-en-alt="Second view of the industrial generator" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-industrial-generador-03-1920.webp"><img src="img/visualizacion-industrial-generador-03-640.webp" alt="Detalle técnico de maquinaria en 3D" data-en-alt="Technical detail of 3D machinery" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-industrial-generador-04-1920.webp"><img src="img/visualizacion-industrial-generador-04-640.webp" alt="Generador insonorizado en contenedor, render 3D" data-en-alt="Containerized soundproof generator, 3D render" loading="lazy" width="640" height="360"></button>
       </div>
+      <div class="dlg-cta"><p data-en="Need this for your machinery?">¿Necesitas algo así para tu maquinaria?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
     </div>
-  </div>
+  </div></div>
+</dialog>
 
-  <!-- MODAL 3: TOUS MANIFESTO -->
-  <div id="modal3" class="modal-overlay fixed inset-0 z-[100] bg-black/60 nav-blur flex items-start justify-center overflow-y-auto" onclick="if(event.target===this)closeModal()">
-    <div class="modal-panel bg-white w-full max-w-[95%] sm:max-w-[90%] md:max-w-[860px] my-4 sm:my-8 md:my-16 mx-2 sm:mx-4 rounded-2xl overflow-hidden shadow-2xl">
-      <div class="relative aspect-[16/9] overflow-hidden">
-        <img src="fernando-anton-r-tous-manifesto-03.jpg" alt="Proyecto de experiencia 3D TOUS Manifesto" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        <button onclick="closeModal()" class="absolute top-3 sm:top-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-black/40 hover:bg-black/60 nav-blur rounded-full flex items-center justify-center text-white transition-colors duration-200">
-          <iconify-icon icon="lucide:x" width="16" height="16"></iconify-icon>
-        </button>
+<dialog id="proyecto-reloj" aria-labelledby="t-reloj">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/modelado-3d-reloj-02-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat" data-en="Product · PBR · Real-time">Producto · PBR · Real-time</p>
+      <h2 id="t-reloj" data-en="Chronograph watch">Reloj cronógrafo</h2>
+      <p class="copy" data-en="Watch asset created at Extendra for immersive showrooms: precise metal finishes in a model light enough for real-time.">Asset de reloj creado en Extendra para showrooms inmersivos: acabados metálicos precisos en un modelo ligero para tiempo real.</p>
+      <div class="gallery three">
+        <button data-full="img/modelado-3d-reloj-01-1200.webp"><img src="img/modelado-3d-reloj-01-640.webp" alt="Reloj cronógrafo en 3D, primera vista" data-en-alt="3D chronograph watch, first view" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-reloj-02-1200.webp"><img src="img/modelado-3d-reloj-02-640.webp" alt="Tres vistas del reloj en 3D" data-en-alt="Three views of the 3D watch" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-reloj-03-1200.webp"><img src="img/modelado-3d-reloj-03-640.webp" alt="Detalle de los materiales metálicos del reloj" data-en-alt="Detail of the watch's metal materials" loading="lazy" width="640" height="360"></button>
       </div>
-      <div class="p-5 sm:p-8 md:p-10 lg:p-12"><h2 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-3 sm:mb-4" data-i18n="Tous Manifesto" data-i18n-en="Tous Manifesto">Tous Manifesto</h2>
-        <div class="project-details">
-          <p class="project-tags" data-i18n="ENTORNO · MODELADO DE PRODUCTO · PBR · VR" data-i18n-en="ENVIRONMENT · PRODUCT MODELING · PBR · VR">ENTORNO · MODELADO DE PRODUCTO · PBR · VR</p>
-          <div class="project-copy">
-            <p data-i18n="Trabajo 3D realizado en Extendra para TOUS MANIFESTO, una experiencia inmersiva desarrollada para la marca TOUS." data-i18n-en="3D work created at Extendra for TOUS MANIFESTO, an immersive experience developed for the TOUS brand.">Trabajo 3D realizado en Extendra para TOUS MANIFESTO, una experiencia inmersiva desarrollada para la marca TOUS.</p>
-            <p data-i18n="Me encargué del modelado del escenario y de las joyas presentes en la experiencia, además del desarrollo de sus materiales y de la preparación de los assets para su integración en el entorno virtual final." data-i18n-en="I modeled the environment and the jewelry featured in the experience, developed their materials and prepared the assets for integration into the final virtual environment.">Me encargué del modelado del escenario y de las joyas presentes en la experiencia, además del desarrollo de sus materiales y de la preparación de los assets para su integración en el entorno virtual final.</p>
-            <p data-i18n="El proyecto fue desarrollado como parte del equipo de Extendra para la experiencia TOUS MANIFESTO." data-i18n-en="The project was developed as part of the Extendra team for the TOUS MANIFESTO experience.">El proyecto fue desarrollado como parte del equipo de Extendra para la experiencia TOUS MANIFESTO.</p>
-          </div>
-          <dl class="project-credits">
-            <div><dt data-i18n="Producido en:" data-i18n-en="Produced at:">Producido en:</dt> <dd><span data-i18n="Extendra para TOUS" data-i18n-en="Extendra for TOUS">Extendra para TOUS</span></dd></div>
-            <div><dt data-i18n="Artista 3D:" data-i18n-en="3D artist:">Artista 3D:</dt> <dd>ANTONPRODS</dd></div>
-            <div><dt data-i18n="UI / UX Designer · Product Designer:" data-i18n-en="UI / UX Designer · Product Designer:">UI / UX Designer · Product Designer:</dt> <dd><a href="https://www.behance.net/gallery/200605277/TOUS-MANIFESTO-Metaverse" target="_blank" rel="noopener noreferrer">Amanda García</a></dd></div>
-          </dl>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-tous-manifesto-03.jpg" alt="Experiencia 3D TOUS Manifesto, vista principal" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-tous-manifesto-13.jpg" alt="Entorno virtual 3D creado para TOUS Manifesto" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-tous-manifesto-14.jpg" alt="Detalle de visualización 3D TOUS Manifesto" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-tous-manifesto-11.jpg" alt="Diseño de entorno 3D para experiencia de marca TOUS" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-tous-manifesto-12.jpg" alt="Escena 3D del proyecto TOUS Manifesto" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-        </div>
-      </div>
+      <dl class="credits">
+        <div><dt data-en="Produced at:">Producido en:</dt> <dd>Extendra</dd></div>
+        <div><dt>Lead Artist:</dt> <dd><a href="https://www.artstation.com/manuelpuchau" target="_blank" rel="noopener">Manuel Puchau</a></dd></div>
+      </dl>
+      <div class="dlg-cta"><p data-en="Want your product to look like this?">¿Quieres que tu producto luzca así?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
     </div>
-  </div>
+  </div></div>
+</dialog>
 
-  <!-- MODAL 4: Reloj Extendra -->
-  <div id="modal4" class="modal-overlay fixed inset-0 z-[100] bg-black/60 nav-blur flex items-start justify-center overflow-y-auto" onclick="if(event.target===this)closeModal()">
-    <div class="modal-panel bg-white w-full max-w-[95%] sm:max-w-[90%] md:max-w-[860px] my-4 sm:my-8 md:my-16 mx-2 sm:mx-4 rounded-2xl overflow-hidden shadow-2xl">
-      <div class="relative aspect-[16/9] overflow-hidden">
-        <img src="fernando-anton-r-reloj-02.jpg" alt="Visualización de producto 3D del reloj Extendra" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        <button onclick="closeModal()" class="absolute top-3 sm:top-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-black/40 hover:bg-black/60 nav-blur rounded-full flex items-center justify-center text-white transition-colors duration-200">
-          <iconify-icon icon="lucide:x" width="16" height="16"></iconify-icon>
-        </button>
-      </div><div class="p-5 sm:p-8 md:p-10 lg:p-12"><h2 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-3 sm:mb-4" data-i18n="Reloj Extendra" data-i18n-en="Extendra Watch">Reloj Extendra</h2>
-        <div class="project-details">
-          <p class="project-tags" data-i18n="MODELADO 3D · PBR · REAL-TIME · VR" data-i18n-en="3D MODELING · PBR · REAL-TIME · VR">MODELADO 3D · PBR · REAL-TIME · VR</p>
-          <div class="project-copy">
-            <p data-i18n="Asset 3D de reloj desarrollado durante mi etapa en Extendra para su uso en entornos virtuales y aplicaciones de showroom inmersivo." data-i18n-en="3D watch asset developed during my time at Extendra for use in virtual environments and immersive showroom applications.">Asset 3D de reloj desarrollado durante mi etapa en Extendra para su uso en entornos virtuales y aplicaciones de showroom inmersivo.</p>
-            <p data-i18n="El objetivo fue preservar la precisión del producto y el carácter de sus materiales, creando al mismo tiempo un asset eficiente y preparado para visualización en tiempo real." data-i18n-en="The aim was to preserve the precision of the product and the character of its materials while creating an efficient asset ready for real-time visualization.">El objetivo fue preservar la precisión del producto y el carácter de sus materiales, creando al mismo tiempo un asset eficiente y preparado para visualización en tiempo real.</p>
-            <p data-i18n="Mi trabajo incluyó modelado 3D, topología, UVs, materiales PBR y preparación del asset para real-time." data-i18n-en="My work included 3D modeling, topology, UVs, PBR materials and preparing the asset for real-time use.">Mi trabajo incluyó modelado 3D, topología, UVs, materiales PBR y preparación del asset para real-time.</p>
-          </div>
-          <dl class="project-credits">
-            <div><dt data-i18n="Producido en:" data-i18n-en="Produced at:">Producido en:</dt> <dd>Extendra</dd></div>
-            <div><dt data-i18n="Artista 3D:" data-i18n-en="3D artist:">Artista 3D:</dt> <dd>ANTONPRODS</dd></div>
-            <div><dt data-i18n="Lead Artist:" data-i18n-en="Lead Artist:">Lead Artist:</dt> <dd><a href="https://www.artstation.com/manuelpuchau" target="_blank" rel="noopener noreferrer">Manuel Puchau</a></dd></div>
-          </dl>
-        </div>
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3"><div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-reloj-01.jpg" alt="Render 3D de reloj Extendra, primera vista" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-reloj-02.jpg" alt="Visualización de producto 3D del reloj Extendra" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="fernando-anton-r-reloj-03.jpg" alt="Detalle renderizado del reloj Extendra" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-        </div>
+<dialog id="proyecto-jordan" aria-labelledby="t-jordan">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/modelado-3d-zapatilla-jordan-01-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat" data-en="Product · PBR · VR">Producto · PBR · VR</p>
+      <h2 id="t-jordan" data-en="Jordan sneaker">Zapatilla Jordan</h2>
+      <p class="copy" data-en="Footwear asset created at Extendra for VR showrooms, keeping the shape, materials and identity of the real product.">Asset de calzado creado en Extendra para showrooms VR, conservando la forma, los materiales y la identidad del producto real.</p>
+      <div class="gallery three">
+        <button data-full="img/modelado-3d-zapatilla-jordan-01-1200.webp"><img src="img/modelado-3d-zapatilla-jordan-01-640.webp" alt="Zapatilla Jordan en 3D, vista en ángulo" data-en-alt="3D Jordan sneaker, angled view" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-zapatilla-jordan-02-1200.webp"><img src="img/modelado-3d-zapatilla-jordan-02-640.webp" alt="Suela de la zapatilla en 3D" data-en-alt="3D sneaker sole" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-zapatilla-jordan-03-1200.webp"><img src="img/modelado-3d-zapatilla-jordan-03-640.webp" alt="Vista lateral de la zapatilla en 3D" data-en-alt="Side view of the 3D sneaker" loading="lazy" width="640" height="360"></button>
       </div>
+      <dl class="credits">
+        <div><dt data-en="Produced at:">Producido en:</dt> <dd>Extendra</dd></div>
+        <div><dt>Lead Artist:</dt> <dd><a href="https://www.artstation.com/manuelpuchau" target="_blank" rel="noopener">Manuel Puchau</a></dd></div>
+      </dl>
+      <div class="dlg-cta"><p data-en="Need 3D assets for your brand?">¿Necesitas assets 3D para tu marca?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
     </div>
-  </div>
+  </div></div>
+</dialog>
 
-  <!-- MODAL 5: Visualización de interiores -->
-  <div id="modal5" class="modal-overlay fixed inset-0 z-[100] bg-black/60 nav-blur flex items-start justify-center overflow-y-auto" onclick="if(event.target===this)closeModal()">
-    <div class="modal-panel bg-white w-full max-w-[95%] sm:max-w-[90%] md:max-w-[860px] my-4 sm:my-8 md:my-16 mx-2 sm:mx-4 rounded-2xl overflow-hidden shadow-2xl">
-      <div class="relative aspect-[16/9] overflow-hidden">
-        <img src="5.jpg" alt="Visualización 3D fotorrealista de interior" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        <button onclick="closeModal()" class="absolute top-3 sm:top-4 right-3 sm:right-4 w-9 h-9 sm:w-10 sm:h-10 bg-black/40 hover:bg-black/60 nav-blur rounded-full flex items-center justify-center text-white transition-colors duration-200">
-          <iconify-icon icon="lucide:x" width="16" height="16"></iconify-icon>
-        </button>
+<dialog id="proyecto-tous" aria-labelledby="t-tous">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/tous-manifesto-entorno-3d-01-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat" data-en="Environment · Jewelry · VR">Entorno · Joyería · VR</p>
+      <h2 id="t-tous">TOUS Manifesto</h2>
+      <p class="copy" data-en="Immersive brand experience created at Extendra for TOUS. I modeled the environment and the jewelry and prepared the assets for the virtual space.">Experiencia inmersiva creada en Extendra para TOUS. Modelé el escenario y las joyas y preparé los assets para el entorno virtual.</p>
+      <div class="gallery three">
+        <button data-full="img/tous-manifesto-entorno-3d-01-1200.webp"><img src="img/tous-manifesto-entorno-3d-01-640.webp" alt="TOUS Manifesto, vista principal" data-en-alt="TOUS Manifesto, main view" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/tous-manifesto-entorno-3d-02-1200.webp"><img src="img/tous-manifesto-entorno-3d-02-640.webp" alt="Entorno virtual de TOUS Manifesto" data-en-alt="TOUS Manifesto virtual environment" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/tous-manifesto-entorno-3d-03-1200.webp"><img src="img/tous-manifesto-entorno-3d-03-640.webp" alt="Detalle del escenario 3D" data-en-alt="Detail of the 3D set" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/tous-manifesto-entorno-3d-04-1200.webp"><img src="img/tous-manifesto-entorno-3d-04-640.webp" alt="Diseño del entorno 3D para TOUS" data-en-alt="3D environment design for TOUS" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/tous-manifesto-entorno-3d-05-1200.webp"><img src="img/tous-manifesto-entorno-3d-05-640.webp" alt="Escena 3D de TOUS Manifesto" data-en-alt="3D scene from TOUS Manifesto" loading="lazy" width="640" height="360"></button>
       </div>
-      <div class="p-5 sm:p-8 md:p-10 lg:p-12"><h2 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-3 sm:mb-4" data-i18n="Visualización de interiores" data-i18n-en="Interior Visualization">Visualización de interiores</h2>
-        <div class="project-details">
-          <p class="project-tags" data-i18n="ARCHVIZ · INTERIORISMO · VISUALIZACIÓN 3D" data-i18n-en="ARCHVIZ · INTERIOR DESIGN · 3D VISUALIZATION">ARCHVIZ · INTERIORISMO · VISUALIZACIÓN 3D</p>
-          <div class="project-copy">
-            <p data-i18n="Proyecto de visualización de interiores realizado para Integral Home Staging, orientado a transformar espacios y propuestas de decoración en imágenes 3D claras y realistas." data-i18n-en="Interior visualization project created for Integral Home Staging, transforming spaces and decorating proposals into clear, realistic 3D images.">Proyecto de visualización de interiores realizado para Integral Home Staging, orientado a transformar espacios y propuestas de decoración en imágenes 3D claras y realistas.</p>
-            <p data-i18n="El trabajo se centró en reproducir los espacios, mobiliario, materiales e iluminación en 3D para comunicar visualmente el resultado de los interiores antes de su ejecución." data-i18n-en="The work focused on recreating spaces, furniture, materials and lighting in 3D to communicate the finished interiors visually before implementation.">El trabajo se centró en reproducir los espacios, mobiliario, materiales e iluminación en 3D para comunicar visualmente el resultado de los interiores antes de su ejecución.</p>
-          </div>
-          <dl class="project-credits">
-            <div><dt data-i18n="Visualización 3D:" data-i18n-en="3D visualization:">Visualización 3D:</dt> <dd>ANTONPRODS</dd></div>
-            <div><dt data-i18n="Cliente:" data-i18n-en="Client:">Cliente:</dt> <dd><a href="https://www.integral-homestaging.es" target="_blank" rel="noopener noreferrer">Integral Home Staging</a></dd></div>
-          </dl>
-        </div>
-
-        <div class="grid grid-cols-2 gap-2 sm:gap-3">
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="5.jpg" alt="Visualización 3D fotorrealista de un espacio interior" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="6.jpg" alt="Segunda vista de diseño interior renderizado en 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="7.jpg" alt="Detalle de materiales e iluminación en interior 3D" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-          <div class="aspect-[4/3] rounded-xl overflow-hidden"><img src="9.jpg" alt="Render arquitectónico de interior" loading="lazy" decoding="async" onclick="openLightbox(this.src)" class="modal-gallery-img w-full h-full object-cover cursor-pointer"></div>
-        </div>
-      </div>
+      <dl class="credits">
+        <div><dt data-en="Produced at:">Producido en:</dt> <dd data-en="Extendra for TOUS">Extendra para TOUS</dd></div>
+        <div><dt>UI / UX · Product Designer:</dt> <dd><a href="https://www.behance.net/gallery/200605277/TOUS-MANIFESTO-Metaverse" target="_blank" rel="noopener">Amanda García</a></dd></div>
+      </dl>
+      <div class="dlg-cta"><p data-en="Planning a brand experience?">¿Preparas una experiencia de marca?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
     </div>
-  </div>
+  </div></div>
+</dialog>
 
-  <!-- ==================== LIGHTBOX ==================== -->
-  <div id="lightbox" class="lightbox inactive fixed inset-0 z-[200] bg-black/90 flex items-center justify-center" onclick="closeLightbox()">
-    <button onclick="event.stopPropagation();closeLightbox()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 sm:w-12 sm:h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors duration-200 z-10">
-      <iconify-icon icon="lucide:x" width="20" height="20"></iconify-icon>
-    </button>
-    <img id="lightboxImg" src="" alt="" class="max-w-[92vw] max-h-[88vh] object-contain rounded-lg shadow-2xl" onclick="event.stopPropagation()">
-  </div>
+<dialog id="proyecto-interiores" aria-labelledby="t-interiores">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/visualizacion-interiores-3d-01-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat">Archviz</p>
+      <h2 id="t-interiores" data-en="Interiors">Interiores</h2>
+      <p class="copy" data-en="Photorealistic interiors for Integral Home Staging, to show the result before carrying it out.">Interiores fotorrealistas para Integral Home Staging, para mostrar el resultado antes de ejecutarlo.</p>
+      <div class="gallery">
+        <button data-full="img/visualizacion-interiores-3d-01-1200.webp"><img src="img/visualizacion-interiores-3d-01-640.webp" alt="Cocina renderizada en 3D" data-en-alt="3D-rendered kitchen" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-interiores-3d-02-1200.webp"><img src="img/visualizacion-interiores-3d-02-640.webp" alt="Segunda vista de interior en 3D" data-en-alt="Second 3D interior view" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-interiores-3d-03-1200.webp"><img src="img/visualizacion-interiores-3d-03-640.webp" alt="Detalle de materiales e iluminación" data-en-alt="Detail of materials and lighting" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/visualizacion-interiores-3d-04-1200.webp"><img src="img/visualizacion-interiores-3d-04-640.webp" alt="Render de interior" data-en-alt="Interior render" loading="lazy" width="640" height="360"></button>
+      </div>
+      <dl class="credits">
+        <div><dt data-en="Client:">Cliente:</dt> <dd><a href="https://www.integral-homestaging.es" target="_blank" rel="noopener">Integral Home Staging</a></dd></div>
+      </dl>
+      <div class="dlg-cta"><p data-en="Need renders for your project?">¿Necesitas renders para tu proyecto?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
+    </div>
+  </div></div>
+</dialog>
 
-</div>
+<dialog id="lightbox" aria-label="Imagen ampliada" data-en-aria-label="Enlarged image">
+  <div class="lb"><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
+  <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Imagen anterior" data-en-aria-label="Previous image"><svg class="i"><use href="#i-left"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Imagen siguiente" data-en-aria-label="Next image"><svg class="i"><use href="#i-right"/></svg></button>
+  <p class="lb-count" id="lbCount"></p>
+</dialog>
 
-<!-- ==================== JAVASCRIPT ==================== -->
 <script>
-(function() {
+(function () {
   'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // === Hero Carousel ===
-  const totalSlides = 4;
-  let currentSlide = 0;
+  var y = $('#year'); if (y) y.textContent = new Date().getFullYear();
 
-  setInterval(function() {
-    var prev = document.getElementById('heroSlide' + currentSlide);
-    currentSlide = (currentSlide + 1) % totalSlides;
-    var next = document.getElementById('heroSlide' + currentSlide);
-    if (prev) prev.style.opacity = '0';
-    if (next) next.style.opacity = '1';
-  }, 8000);
+  var header = $('.site-header');
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 10); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // === Mobile Menu ===
-  var menuOpen = false;
-  var menuToggle = document.getElementById('menuToggle');
-  var mobileMenu = document.getElementById('mobileMenu');
-  var menuIcon = menuToggle.querySelector('iconify-icon');
+  /* Menú móvil */
+  var burger = $('#burger'), menu = $('#menu');
+  function setMenu(open) { burger.setAttribute('aria-expanded', open ? 'true' : 'false'); menu.classList.toggle('open', open); }
+  burger.addEventListener('click', function () { setMenu(burger.getAttribute('aria-expanded') !== 'true'); });
+  $$('#menu a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  document.addEventListener('click', function (e) { if (!header.contains(e.target)) setMenu(false); });
 
-  menuToggle.addEventListener('click', function() {
-    menuOpen = !menuOpen;
-    if (menuOpen) {
-      mobileMenu.classList.add('open');
-      menuIcon.setAttribute('icon', 'lucide:x');
-    } else {
-      mobileMenu.classList.remove('open');
-      menuIcon.setAttribute('icon', 'lucide:menu');
-    }
+  /* Carrusel de portada */
+  var slides = $$('.slide');
+  window.addEventListener('load', function () {
+    slides.forEach(function (s) { var img = $('img', s); if (img.dataset.srcset) { img.srcset = img.dataset.srcset; img.src = img.dataset.src; } });
+    if (reduce || slides.length < 2) return;
+    var i = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      slides[i].classList.remove('on'); i = (i + 1) % slides.length; slides[i].classList.add('on');
+    }, 6500);
   });
 
-  document.querySelectorAll('.mobile-nav-link').forEach(function(link) {
-    link.addEventListener('click', function() {
-      menuOpen = false;
-      mobileMenu.classList.remove('open');
-      menuIcon.setAttribute('icon', 'lucide:menu');
-    });
-  });
+  /* Aparición suave */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+  } else { $$('.reveal').forEach(function (el) { el.classList.add('in'); }); }
 
-  // Close mobile menu on scroll
-  var scrollTimeout;
-  window.addEventListener('scroll', function() {
-    if (menuOpen) {
-      clearTimeout(scrollTimeout);
-      scrollTimeout = setTimeout(function() {
-        menuOpen = false;
-        mobileMenu.classList.remove('open');
-        menuIcon.setAttribute('icon', 'lucide:menu');
-      }, 300);
-    }
-  });
-
-  // === Navbar Shadow ===
-  var navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', function() {
-    if (window.scrollY > 10) {
-      navbar.classList.add('shadow-sm');
-    } else {
-      navbar.classList.remove('shadow-sm');
-    }
-  });
-
-  // === Scroll Reveal ===
-  var revealObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('active');
-      }
-    });
-  }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
-
-  document.querySelectorAll('.reveal').forEach(function(el) {
-    revealObserver.observe(el);
-  });
-
-  // === Modals ===
-  window.openModal = function(id) {
-    var modal = document.getElementById(id);
-    if (modal) {
-      modal.classList.add('open');
-      document.body.classList.add('modal-open');
-      var scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
-      document.body.style.paddingRight = scrollbarWidth + 'px';
-    }
-  };
-
-  window.closeModal = function() {
-    document.querySelectorAll('.modal-overlay.open').forEach(function(modal) {
-      modal.classList.remove('open');
-    });
-    document.body.classList.remove('modal-open');
-    document.body.style.paddingRight = '0px';
-  };
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-      closeModal();
-      closeLightbox();
-    }
-  });
-
-  // === Lightbox ===
-  window.openLightbox = function(src) {
-    var lightbox = document.getElementById('lightbox');
-    var lightboxImg = document.getElementById('lightboxImg');
-    lightboxImg.src = src;
-    lightbox.classList.remove('inactive');
-    lightbox.classList.add('active');
-    document.body.classList.add('modal-open');
-  };
-
-  window.closeLightbox = function() {
-    var lightbox = document.getElementById('lightbox');
-    lightbox.classList.remove('active');
-    lightbox.classList.add('inactive');
-    // Only remove modal-open if no modal is also open
-    if (!document.querySelector('.modal-overlay.open')) {
-      document.body.classList.remove('modal-open');
-    }
-  };
-
-  // === Contact Form (Formspree) ===
-  var contactForm = document.getElementById('contactForm');
-  var formFields = document.getElementById('formFields');
-  var formSuccess = document.getElementById('formSuccess');
-  var formErrorMsg = document.getElementById('formErrorMsg');
-
-  contactForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    var data = new FormData(contactForm);
-    fetch(contactForm.action, {
-      method: 'POST',
-      body: data,
-      headers: { Accept: 'application/json' },
-    })
-    .then(function(res) {
-      if (res.ok) {
-        formFields.classList.add('hidden');
-        formSuccess.classList.remove('hidden');
-        formErrorMsg.classList.add('hidden');
-        contactForm.reset();
-      } else {
-        formErrorMsg.classList.remove('hidden');
-      }
-    })
-    .catch(function() {
-      formErrorMsg.classList.remove('hidden');
-    });
-  });
-
-})();
-
-// ==================== i18n LANGUAGE TOGGLE ====================
-(function() {
-  var currentLang = localStorage.getItem('lang') || 'es';
-
-  function applyLang(lang) {
-    currentLang = lang;
-    localStorage.setItem('lang', lang);
-    document.documentElement.lang = lang;
-
-    var seo = lang === 'en' ? {
-      title: 'ANTON PRODS | Industrial 3D Modeling & Visualization',
-      description: '3D studio specializing in custom 3D modeling, CAD optimization, PBR materials and product visualization for industry, agencies and real-time applications.'
-    } : {
-      title: 'ANTON PRODS | Modelado 3D industrial y visualización',
-      description: 'Estudio 3D especializado en modelado a medida, optimización CAD, materiales PBR y visualización de producto para industria, agencias y tiempo real.'
-    };
-
-    document.title = seo.title;
-
-    // Update meta description
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', seo.description);
-    }
-
-    var ogTitle = document.querySelector('meta[property="og:title"]');
-    var ogDescription = document.querySelector('meta[property="og:description"]');
-    var ogLocale = document.querySelector('meta[property="og:locale"]');
-    var twitterTitle = document.querySelector('meta[name="twitter:title"]');
-    var twitterDescription = document.querySelector('meta[name="twitter:description"]');
-    if (ogTitle) ogTitle.setAttribute('content', seo.title);
-    if (ogDescription) ogDescription.setAttribute('content', seo.description);
-    if (ogLocale) ogLocale.setAttribute('content', lang === 'en' ? 'en_US' : 'es_ES');
-    if (twitterTitle) twitterTitle.setAttribute('content', seo.title);
-    if (twitterDescription) twitterDescription.setAttribute('content', seo.description);
-
-    // Update all text elements with data-i18n / data-i18n-en
-    document.querySelectorAll('[data-i18n][data-i18n-en]').forEach(function(el) {
-      var text = lang === 'en' ? el.getAttribute('data-i18n-en') : el.getAttribute('data-i18n');
-      el.textContent = text;
-    });
-
-    // Update input placeholders
-    document.querySelectorAll('[data-ph-en]').forEach(function(el) {
-      if (lang === 'en') {
-        if (el.getAttribute('data-ph-es')) el.placeholder = el.getAttribute('data-ph-es');
-        el.placeholder = el.getAttribute('data-ph-en');
-      } else {
-        if (el.getAttribute('data-ph-es')) el.placeholder = el.getAttribute('data-ph-es');
-      }
-    });
-
-    // Update toggle labels
-    var label = lang === 'en' ? 'ES' : 'EN';
-    var langLabel = document.getElementById('langLabel');
-    var langLabelMobile = document.getElementById('langLabelMobile');
-    if (langLabel) langLabel.textContent = label;
-    if (langLabelMobile) langLabelMobile.textContent = label;
+  /* Botón fijo en móvil */
+  var sticky = $('#stickyCta');
+  if (sticky && 'IntersectionObserver' in window) {
+    var heroVisible = true, contactVisible = false;
+    var upd = function () { sticky.classList.toggle('show', !heroVisible && !contactVisible); };
+    new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; upd(); }).observe($('.hero'));
+    new IntersectionObserver(function (e) { contactVisible = e[0].isIntersecting; upd(); }, { threshold: 0.1 }).observe($('#contacto'));
   }
 
-  window.toggleLang = function() {
-    applyLang(currentLang === 'es' ? 'en' : 'es');
-  };
+  /* Fichas de proyecto (enlazables con #proyecto-xxx) */
+  var lastTrigger = null;
+  function openDialog(id, trigger) {
+    var d = document.getElementById(id);
+    if (!d || d.open || d.tagName !== 'DIALOG') return;
+    lastTrigger = trigger || null;
+    d.showModal();
+    var sc = $('.dlg-scroll', d); if (sc) sc.scrollTop = 0;
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+    track('ver_proyecto', { proyecto: id });
+  }
+  function closeDialog(d) { if (d.open) d.close(); }
+  $$('[data-open]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); openDialog(b.dataset.open, b); });
+  });
+  $$('dialog').forEach(function (d) {
+    d.addEventListener('close', function () {
+      if (d.id === 'lightbox') return;
+      var f = $('.video iframe', d); if (f) { f.remove(); $('.video button', d).hidden = false; }
+      if (history.replaceState && location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search);
+      if (lastTrigger) { lastTrigger.focus({ preventScroll: true }); lastTrigger = null; }
+    });
+    d.addEventListener('click', function (e) {
+      if (e.target === d || e.target.classList.contains('dlg-scroll') || e.target.classList.contains('lb')) closeDialog(d);
+    });
+    $$('[data-close]', d).forEach(function (b) { b.addEventListener('click', function () { closeDialog(d); }); });
+  });
+  $$('[data-close-go]').forEach(function (a) { a.addEventListener('click', function () { var d = a.closest('dialog'); if (d) closeDialog(d); }); });
+  function fromHash() { if (/^#proyecto-/.test(location.hash)) openDialog(location.hash.slice(1)); }
+  window.addEventListener('hashchange', fromHash); fromHash();
 
-  // Store original placeholders on load
-  document.querySelectorAll('[data-ph-en]').forEach(function(el) {
-    el.setAttribute('data-ph-es', el.placeholder);
+  /* Vídeo: solo se carga al pulsar */
+  $$('.video').forEach(function (v) {
+    var b = $('button', v);
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.video + '?autoplay=1&rel=0';
+      f.title = b.getAttribute('aria-label');
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.hidden = true; v.appendChild(f);
+    });
   });
 
-  // Apply saved language
-  applyLang(currentLang);
+  /* Visor de imágenes */
+  var lb = $('#lightbox'), lbImg = $('#lbImg'), lbCount = $('#lbCount'), group = [], idx = 0;
+  function showLb() { var b = group[idx]; lbImg.src = b.dataset.full; lbImg.alt = $('img', b).alt; lbCount.textContent = (idx + 1) + ' / ' + group.length; }
+  $$('.gallery button').forEach(function (b) {
+    b.addEventListener('click', function () { group = $$('button', b.parentNode); idx = group.indexOf(b); showLb(); lb.showModal(); });
+  });
+  $('#lbPrev').addEventListener('click', function () { idx = (idx - 1 + group.length) % group.length; showLb(); });
+  $('#lbNext').addEventListener('click', function () { idx = (idx + 1) % group.length; showLb(); });
+  lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') $('#lbPrev').click(); if (e.key === 'ArrowRight') $('#lbNext').click(); });
+  var tx = null;
+  lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) (dx > 0 ? $('#lbPrev') : $('#lbNext')).click();
+  });
+
+  /* Formulario (Formspree) */
+  var form = $('#contactForm'), status = $('#formStatus'), btn = $('#submitBtn');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var label = btn.innerHTML;
+    btn.disabled = true; btn.textContent = form.dataset.sending;
+    status.textContent = ''; status.classList.remove('err');
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error();
+        $('#formFields').hidden = true;
+        var ok = $('#formSuccess'); ok.hidden = false; ok.focus();
+        form.reset();
+        track('generate_lead', { form: 'contacto' });
+      })
+      .catch(function () { status.textContent = form.dataset.error; status.classList.add('err'); })
+      .then(function () { btn.disabled = false; btn.innerHTML = label; });
+  });
+
+  /* Medición (si añades Google Analytics o Plausible) */
+  function track(name, params) {
+    try {
+      if (window.gtag) window.gtag('event', name, params || {});
+      if (window.plausible) window.plausible(name, { props: params || {} });
+    } catch (e) {}
+  }
+  $$('[data-cta]').forEach(function (a) { a.addEventListener('click', function () { track('cta_click', { posicion: a.dataset.cta }); }); });
 })();
 </script>
-
-
-</body></html>
+</body>
+</html>

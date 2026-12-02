@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://antonprods.com/</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://antonprods.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://antonprods.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://antonprods.com/"/>
+    <image:image><image:loc>https://antonprods.com/img/visualizacion-industrial-generador-01-1920.webp</image:loc></image:image>
+    <image:image><image:loc>https://antonprods.com/img/modelado-3d-zapatilla-jordan-01-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://antonprods.com/img/tous-manifesto-entorno-3d-01-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://antonprods.com/img/modelado-3d-reloj-02-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://antonprods.com/img/visualizacion-interiores-3d-01-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://antonprods.com/img/fernando-anton-artista-3d-900.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://antonprods.com/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://antonprods.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://antonprods.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://antonprods.com/"/>
   </url>
 </urlset>
