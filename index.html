@@ -215,16 +215,35 @@
     .proj .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px 0}
     .proj h3{font-size:1.02rem;font-weight:600;letter-spacing:-.01em}
     .proj span.cat{font-size:.8rem;color:var(--soft);white-space:nowrap}
-    .proj .more{display:none}
+    .proj .more,.proj .desc{display:none}
+    .cat-side{display:flex;align-items:center;gap:14px}
+    .rail-nav,.rail-dots{display:none}
+    /* PC: todas las categorías con el mismo formato (imagen grande + ficha al lado) y carrusel lateral */
     @media (min-width:760px){
-      .proj.wide{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:stretch;background:var(--alt);border-radius:16px;overflow:hidden}
-      .proj.wide .media{border-radius:0;aspect-ratio:16/9}
-      .proj.wide .go{display:none}
-      .proj.wide .meta{flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:32px}
-      .proj.wide h3{font-size:1.35rem}
-      .proj.wide .more{display:inline-block;margin-top:14px;font-size:.9rem;font-weight:600;color:var(--accent-ink)}
-      .proj.wide:hover .more{text-decoration:underline}
+      .rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:calc(50% - 50vw);padding-right:calc(50vw - 50%)}
+      .rail::-webkit-scrollbar{display:none}
+      .rail>.proj{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:stretch;background:var(--alt);border-radius:16px;overflow:hidden;aspect-ratio:26/9;transition:opacity .4s var(--ease)}
+      /* Todas las tarjetas miden lo mismo; la siguiente asoma por el margen derecho. En pantallas estrechas se reduce un poco para que asome igualmente */
+      .rail>.proj:not(:only-child){flex-basis:calc(100% - max(0px, 84px - (50vw - 50%)))}
+      .rail>.proj.off{opacity:.45}
+      .rail>.proj.off:hover{opacity:.7}
+      .rail .proj .media{border-radius:0;aspect-ratio:auto;height:100%}
+      .rail .proj .go{display:none}
+      .rail .proj .meta{flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:clamp(22px,3vw,32px)}
+      .rail .proj h3{font-size:1.35rem}
+      .rail .proj .desc{display:block;margin-top:8px;font-size:.92rem;line-height:1.55;color:var(--muted);max-width:34ch}
+      .rail .proj .more{display:inline-block;margin-top:14px;font-size:.9rem;font-weight:600;color:var(--accent-ink)}
+      .rail .proj:hover .more{text-decoration:underline}
+      .has-rail .rail-nav{display:flex;gap:8px}
+      .rail-btn{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line-2);background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s,opacity .2s}
+      .rail-btn .i{width:18px;height:18px}
+      .rail-btn:hover:not(:disabled){background:var(--navy);border-color:var(--navy);color:#fff}
+      .rail-btn:disabled{opacity:.35;cursor:default}
+      .has-rail .rail-dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+      .rail-dots button{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:var(--line-2);cursor:pointer;transition:width .3s var(--ease),background .3s}
+      .rail-dots button.on{width:26px;background:var(--accent)}
     }
+    @media (min-width:760px) and (prefers-reduced-motion:reduce){.rail{scroll-behavior:auto}}
 
     /* Servicios */
     .services{display:grid;gap:16px;grid-template-columns:1fr}
@@ -452,46 +471,61 @@
         <a href="#cat-industrial" data-en="Industrial machinery">Maquinaria industrial</a>
         <a href="#cat-producto" data-en="Product · VR / Real-time">Producto · VR / Real-time</a>
         <a href="#cat-interiores" data-en="Interiors">Interiores</a>
+        <a href="#cat-personal" data-en="Personal project">Proyecto personal</a>
       </nav>
 
       <div class="cat-block reveal" id="cat-industrial">
-        <header class="cat-head"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="count" data-en="2 projects">2 proyectos</span></header>
-        <div class="grid cols-2">
+        <header class="cat-head"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><div class="cat-side"><span class="count" data-en="2 projects">2 proyectos</span><div class="rail-nav"><button type="button" class="rail-btn" data-dir="-1" aria-label="Proyecto anterior" data-en-aria-label="Previous project"><svg class="i"><use href="#i-left"/></svg></button><button type="button" class="rail-btn" data-dir="1" aria-label="Proyecto siguiente" data-en-aria-label="Next project"><svg class="i"><use href="#i-right"/></svg></button></div></div></header>
+        <div class="rail grid cols-2">
           <a class="proj" href="#proyecto-industrial-2026" data-open="proyecto-industrial-2026" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-industrial-grupo-electrogeno-kg200a-02-640.webp" srcset="img/visualizacion-industrial-grupo-electrogeno-kg200a-02-640.webp 640w, img/visualizacion-industrial-grupo-electrogeno-kg200a-02-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Render 3D de un grupo electrógeno industrial" data-en-alt="3D render of an industrial generator set" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="cat" data-en="Renders · CAD · 2026">Renders · CAD · 2026</span></div>
-        </a>
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-industrial-grupo-electrogeno-kg200a-02-640.webp" srcset="img/visualizacion-industrial-grupo-electrogeno-kg200a-02-640.webp 640w, img/visualizacion-industrial-grupo-electrogeno-kg200a-02-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Render 3D de un grupo electrógeno industrial" data-en-alt="3D render of an industrial generator set" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="cat" data-en="Renders · CAD · 2026">Renders · CAD · 2026</span><p class="desc" data-en="Engineering CAD turned into clear, attractive visuals for catalogs and sales presentations.">CAD de ingeniería convertido en imágenes claras y atractivas para catálogo y presentaciones comerciales.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
           <a class="proj" href="#proyecto-industrial" data-open="proyecto-industrial" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-industrial-generador-01-640.webp" srcset="img/visualizacion-industrial-generador-01-640.webp 640w, img/visualizacion-industrial-generador-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Render 3D de un generador industrial" data-en-alt="3D render of an industrial generator" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="cat" data-en="Renders · CAD · 2025">Renders · CAD · 2025</span></div>
-        </a>
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-industrial-generador-01-640.webp" srcset="img/visualizacion-industrial-generador-01-640.webp 640w, img/visualizacion-industrial-generador-01-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Render 3D de un generador industrial" data-en-alt="3D render of an industrial generator" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3 data-en="Industrial machinery">Maquinaria industrial</h3><span class="cat" data-en="Renders · CAD · 2025">Renders · CAD · 2025</span><p class="desc" data-en="Engineering CAD turned into clear, attractive visuals for catalogs and sales presentations.">CAD de ingeniería convertido en imágenes claras y atractivas para catálogo y presentaciones comerciales.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
         </div>
+        <div class="rail-dots" aria-hidden="true"></div>
       </div>
 
       <div class="cat-block reveal" id="cat-producto">
-        <header class="cat-head"><h3 data-en="Product · VR / Real-time">Producto · VR / Real-time</h3><span class="count" data-en="3 projects">3 proyectos</span></header>
-        <div class="grid cols-3">
+        <header class="cat-head"><h3 data-en="Product · VR / Real-time">Producto · VR / Real-time</h3><div class="cat-side"><span class="count" data-en="3 projects">3 proyectos</span><div class="rail-nav"><button type="button" class="rail-btn" data-dir="-1" aria-label="Proyecto anterior" data-en-aria-label="Previous project"><svg class="i"><use href="#i-left"/></svg></button><button type="button" class="rail-btn" data-dir="1" aria-label="Proyecto siguiente" data-en-aria-label="Next project"><svg class="i"><use href="#i-right"/></svg></button></div></div></header>
+        <div class="rail grid cols-3">
           <a class="proj" href="#proyecto-reloj" data-open="proyecto-reloj" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/modelado-3d-reloj-02-640.webp" srcset="img/modelado-3d-reloj-02-640.webp 640w, img/modelado-3d-reloj-02-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Visualización 3D de un reloj cronógrafo de acero" data-en-alt="3D visualization of a steel chronograph watch" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3 data-en="Chronograph watch">Reloj cronógrafo</h3><span class="cat" data-en="Product · Real-time">Producto · Real-time</span></div>
-        </a>
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/modelado-3d-reloj-02-640.webp" srcset="img/modelado-3d-reloj-02-640.webp 640w, img/modelado-3d-reloj-02-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Visualización 3D de un reloj cronógrafo de acero" data-en-alt="3D visualization of a steel chronograph watch" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3 data-en="Chronograph watch">Reloj cronógrafo</h3><span class="cat" data-en="Product · Real-time">Producto · Real-time</span><p class="desc" data-en="Watch asset for immersive showrooms: precise metal finishes in a model light enough for real-time.">Asset de reloj para showrooms inmersivos: acabados metálicos precisos en un modelo ligero para tiempo real.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
           <a class="proj" href="#proyecto-jordan" data-open="proyecto-jordan" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/modelado-3d-zapatilla-jordan-01-640.webp" srcset="img/modelado-3d-zapatilla-jordan-01-640.webp 640w, img/modelado-3d-zapatilla-jordan-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Modelo 3D de una zapatilla Jordan roja" data-en-alt="3D model of a red Jordan sneaker" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3 data-en="Jordan sneaker">Zapatilla Jordan</h3><span class="cat" data-en="Product · VR">Producto · VR</span></div>
-        </a>
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/modelado-3d-zapatilla-jordan-01-640.webp" srcset="img/modelado-3d-zapatilla-jordan-01-640.webp 640w, img/modelado-3d-zapatilla-jordan-01-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Modelo 3D de una zapatilla Jordan roja" data-en-alt="3D model of a red Jordan sneaker" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3 data-en="Jordan sneaker">Zapatilla Jordan</h3><span class="cat" data-en="Product · VR">Producto · VR</span><p class="desc" data-en="Footwear asset for VR showrooms, true to the shape, materials and identity of the real product.">Asset de calzado para showrooms VR, fiel a la forma, los materiales y la identidad del producto real.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
           <a class="proj" href="#proyecto-tous" data-open="proyecto-tous" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/tous-manifesto-entorno-3d-01-640.webp" srcset="img/tous-manifesto-entorno-3d-01-640.webp 640w, img/tous-manifesto-entorno-3d-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Entorno 3D de la experiencia TOUS Manifesto" data-en-alt="3D environment of the TOUS Manifesto experience" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3>TOUS Manifesto</h3><span class="cat" data-en="Environment · VR">Entorno · VR</span></div>
-        </a>
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/tous-manifesto-entorno-3d-01-640.webp" srcset="img/tous-manifesto-entorno-3d-01-640.webp 640w, img/tous-manifesto-entorno-3d-01-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Entorno 3D de la experiencia TOUS Manifesto" data-en-alt="3D environment of the TOUS Manifesto experience" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3>TOUS Manifesto</h3><span class="cat" data-en="Environment · VR">Entorno · VR</span><p class="desc" data-en="Immersive brand experience for TOUS: environment, jewelry and assets for the virtual space.">Experiencia inmersiva de marca para TOUS: escenario, joyas y assets para el espacio virtual.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
         </div>
+        <div class="rail-dots" aria-hidden="true"></div>
       </div>
 
       <div class="cat-block reveal" id="cat-interiores">
-        <header class="cat-head"><h3 data-en="Interiors">Interiores</h3><span class="count" data-en="1 project">1 proyecto</span></header>
-        <a class="proj wide" href="#proyecto-interiores" data-open="proyecto-interiores" aria-haspopup="dialog">
-          <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-interiores-3d-01-640.webp" srcset="img/visualizacion-interiores-3d-01-640.webp 640w, img/visualizacion-interiores-3d-01-1200.webp 1200w" sizes="(min-width:1000px) 340px, (min-width:640px) 50vw, 100vw" alt="Render 3D fotorrealista de una cocina" data-en-alt="Photorealistic 3D render of a kitchen" loading="lazy" decoding="async" width="640" height="360"></div>
-          <div class="meta"><h3 data-en="Interiors">Interiores</h3><span class="cat">Archviz</span><span class="more" data-en="View project →">Ver proyecto →</span></div>
-        </a>
+        <header class="cat-head"><h3 data-en="Interiors">Interiores</h3><div class="cat-side"><span class="count" data-en="1 project">1 proyecto</span></div></header>
+        <div class="rail grid">
+          <a class="proj" href="#proyecto-interiores" data-open="proyecto-interiores" aria-haspopup="dialog">
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/visualizacion-interiores-3d-01-640.webp" srcset="img/visualizacion-interiores-3d-01-640.webp 640w, img/visualizacion-interiores-3d-01-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Render 3D fotorrealista de una cocina" data-en-alt="Photorealistic 3D render of a kitchen" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3 data-en="Interiors">Interiores</h3><span class="cat">Archviz</span><p class="desc" data-en="Photorealistic interiors for Integral Home Staging, to show the result before it's built.">Interiores fotorrealistas para Integral Home Staging, para mostrar el resultado antes de ejecutarlo.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="cat-block reveal" id="cat-personal">
+        <header class="cat-head"><h3 data-en="Personal project">Proyecto personal</h3><div class="cat-side"><span class="count" data-en="1 project">1 proyecto</span></div></header>
+        <div class="rail grid">
+          <a class="proj" href="#proyecto-jordan-191" data-open="proyecto-jordan-191" aria-haspopup="dialog">
+            <div class="media"><span class="go" data-en="View project">Ver proyecto</span><img src="img/modelado-3d-jordan-191-01-640.webp" srcset="img/modelado-3d-jordan-191-01-640.webp 640w, img/modelado-3d-jordan-191-01-1200.webp 1200w" sizes="(min-width:760px) 660px, (min-width:640px) 50vw, 100vw" alt="Modelo 3D mid-poly del Fórmula 1 Jordan 191" data-en-alt="Mid-poly 3D model of the Jordan 191 Formula 1 car" loading="lazy" decoding="async" width="640" height="360"></div>
+            <div class="meta"><h3>Jordan 191</h3><span class="cat" data-en="Mid-poly · Games">Mid-poly · Videojuegos</span><p class="desc" data-en="Personal project: the 1991 Jordan F1 car modeled in mid-poly, keeping as much detail as possible with geometry optimized for games.">Proyecto personal: el Jordan de F1 de 1991 modelado en mid-poly, conservando el máximo detalle con una geometría optimizada para videojuegos.</p><span class="more" data-en="View project →">Ver proyecto →</span></div>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -852,6 +886,32 @@
   </div></div>
 </dialog>
 
+<dialog id="proyecto-jordan-191" aria-labelledby="t-jordan-191">
+  <div class="dlg-scroll"><div class="dlg-panel">
+    <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="dlg-cover"><img src="img/modelado-3d-jordan-191-01-1200.webp" alt="" loading="lazy" width="1200" height="675"></div>
+    <div class="dlg-body">
+      <p class="cat" data-en="Personal project · Mid-poly · Games">Proyecto personal · Mid-poly · Videojuegos</p>
+      <h2 id="t-jordan-191">Jordan 191</h2>
+      <p class="copy" data-en="Personal project: the 1991 Jordan Formula 1 car modeled in mid-poly. The goal was to keep as much detail as possible — livery, cockpit, suspension, wheels — while keeping the model light and ready for real-time engines.">Proyecto personal: el Fórmula 1 Jordan de 1991 modelado en mid-poly. El objetivo fue conservar el máximo detalle posible (decoración, habitáculo, suspensiones, ruedas) manteniendo un modelo ligero y listo para motores en tiempo real.</p>
+      <dl class="facts">
+        <div><dt data-en="Challenge">Reto</dt><dd data-en="Maximum detail with the lowest possible cost.">Máximo detalle con el menor coste posible.</dd></div>
+        <div><dt data-en="My role">Mi papel</dt><dd data-en="Modeling, UVs, textures and rendering.">Modelado, UVs, texturas y render.</dd></div>
+        <div><dt data-en="Use">Uso</dt><dd data-en="Video games and real-time.">Videojuegos y tiempo real.</dd></div>
+      </dl>
+      <div class="gallery three">
+        <button data-full="img/modelado-3d-jordan-191-01-1920.webp"><img src="img/modelado-3d-jordan-191-01-640.webp" alt="Vista frontal tres cuartos del Jordan 191 en 3D" data-en-alt="Front three-quarter view of the 3D Jordan 191" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-jordan-191-02-1920.webp"><img src="img/modelado-3d-jordan-191-02-640.webp" alt="Vista trasera tres cuartos del Jordan 191" data-en-alt="Rear three-quarter view of the Jordan 191" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-jordan-191-03-1920.webp"><img src="img/modelado-3d-jordan-191-03-640.webp" alt="Detalle del alerón trasero" data-en-alt="Rear wing detail" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-jordan-191-04-1920.webp"><img src="img/modelado-3d-jordan-191-04-640.webp" alt="Detalle del habitáculo y el volante" data-en-alt="Cockpit and steering wheel detail" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-jordan-191-05-1920.webp"><img src="img/modelado-3d-jordan-191-05-640.webp" alt="Detalle de la rueda delantera y el pontón" data-en-alt="Front wheel and sidepod detail" loading="lazy" width="640" height="360"></button>
+        <button data-full="img/modelado-3d-jordan-191-06-1920.webp"><img src="img/modelado-3d-jordan-191-06-640.webp" alt="Detalle de la toma de aire y el radiador de aceite" data-en-alt="Airbox and oil cooler detail" loading="lazy" width="640" height="360"></button>
+      </div>
+      <div class="dlg-cta"><p data-en="Need optimized 3D models for your game?">¿Necesitas modelos 3D optimizados para tu juego?</p><a class="btn" href="#contacto" data-close-go data-cta="proyecto" data-en="Get a quote">Solicitar presupuesto</a></div>
+    </div>
+  </div></div>
+</dialog>
+
 <dialog id="lightbox" aria-label="Imagen ampliada" data-en-aria-label="Enlarged image">
   <div class="lb"><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
   <button class="dlg-close" data-close aria-label="Cerrar" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
@@ -897,6 +957,47 @@
     new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; upd(); }).observe($('.hero'));
     new IntersectionObserver(function (e) { contactVisible = e[0].isIntersecting; upd(); }, { threshold: 0.1 }).observe($('#contacto'));
   }
+
+  /* Carrusel de proyectos (solo PC) */
+  var lang = document.documentElement.lang === 'en';
+  $$('.cat-block').forEach(function (blk) {
+    var rail = $('.rail', blk), cards = $$('.proj', rail), dots = $('.rail-dots', blk);
+    if (cards.length < 2 || !dots) return;
+    blk.classList.add('has-rail');
+    var prev = $('[data-dir="-1"]', blk), next = $('[data-dir="1"]', blk);
+    cards.forEach(function (c, i) {
+      var d = document.createElement('button');
+      d.type = 'button'; d.tabIndex = -1;
+      d.setAttribute('aria-label', (lang ? 'Project ' : 'Proyecto ') + (i + 1));
+      d.addEventListener('click', function () { to(i); });
+      dots.appendChild(d);
+    });
+    var dl = $$('button', dots);
+    function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+    function cur() {
+      var max = rail.scrollWidth - rail.clientWidth;
+      if (rail.scrollLeft >= max - 4) return cards.length - 1;
+      return Math.round(rail.scrollLeft / step());
+    }
+    function to(i) { i = Math.max(0, Math.min(cards.length - 1, i)); rail.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft }); }
+    function upd() {
+      var i = cur(), max = rail.scrollWidth - rail.clientWidth;
+      prev.disabled = rail.scrollLeft <= 4;
+      next.disabled = rail.scrollLeft >= max - 4;
+      dl.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      cards.forEach(function (c, k) { c.classList.toggle('off', k !== i && getComputedStyle(rail).display === 'flex'); });
+    }
+    prev.addEventListener('click', function () { to(cur() - 1); });
+    next.addEventListener('click', function () { to(cur() + 1); });
+    cards.forEach(function (c, k) {
+      c.addEventListener('click', function (e) {
+        if (c.classList.contains('off')) { e.preventDefault(); e.stopImmediatePropagation(); to(k); }
+      }, true);
+    });
+    var t; rail.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(upd, 60); }, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
 
   /* Fichas de proyecto (enlazables con #proyecto-xxx) */
   var lastTrigger = null;
